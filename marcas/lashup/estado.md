@@ -3,6 +3,7 @@
 Última actualización: 20/12/2026 (parte diario), con datos de Bases hasta el 19/12/2026.
 
 ## Situación
+- **Caja (20/12, dato de Marina):** $340.480 disponibles (Naranja X $280.360, Pago Nube $44.536, Mercado Pago $15.584), más $380.352 por liberar en Pago Nube. **Vencimientos:** crédito de Mercado Pago, $1.983.719 en un solo pago el 13/01. Browlash, ~$1,53M (ideal antes de enero). Fran, USD 600 + $1M sin apuro. Además, el traslado de Maxymova de Madrid a Carlos Paz (sin dato). Detalle en `numeros.md`. **La prioridad es llegar al 13/01 con la plata del crédito.**
 - Diciembre al 19: $4.771.585 en 66 pedidos, sin pauta en Meta (+30% contra nov 1–19; −10% contra dic 2025). Proyección de cierre: ~$5,9M (estimación). Punto de equilibrio estimado: ~$1,6M/mes sin pauta, sin contar el retiro de Marina. Estrategia del mes: retargeting a público tibio y caliente por WhatsApp. No se usan cupones en diciembre.
 - La tienda vende, pero no deja ganancia. El gerente diario (tarea programada desde el 13/12) encontró varias causas posibles:
   - Costos incompletos o mal calculados: falla el pack_factor, faltan los cargos de importación y hay variantes que se venden sin costo cargado.
@@ -12,7 +13,7 @@
   - La factura de Plenitude del 26/11 tiene el descuento aplicado dos veces (estimación fuerte): Oily Glue Balm y Full Btox están en ~14% de margen, no en ~36%.
   - De julio a noviembre se gastó mucho más en pauta y no entraron más clientas.
   - En Bases el piso de margen está en 5% y no en el 25% que fijó Marina, así que no salta ninguna alerta.
-- Paso 2 BELLA agotado desde el 04/12 (~$590.000/mes de venta perdida). Diferencias de stock entre Bases y la tienda: Paso 2 Bella y adhesivos Neicha Elite. Lo de The Lion Beauty quedó resuelto (20/12).
+- Paso 2 BELLA figura en 0 en la tienda desde el 04/12, pero Marina confirmó el 20/12 que las monodosis están (Bases tiene 397). Falta que Ara las cuente y cargarlas. Diferencias de stock entre Bases y la tienda: Paso 2 Bella y adhesivos Neicha Elite. Lo de The Lion Beauty quedó resuelto (20/12).
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia no lee precios en la mayoría de las tiendas.
 - Tareas abiertas en Bases: 13 (Fran 6, Ara 6, Marina 1), bajaron de 26 el 20/12. Todavía arriba del tope de 12 y de 5 por persona.
@@ -30,8 +31,7 @@
 ## Preguntas abiertas para Marina
 - ¿Confirmás el tope de CPA de $11.000 para enero?
 - ¿Cuál es la cuenta publicitaria de Meta de Lashup?
-- ¿Cuánto retirás por mes de Lashup? (para el punto de equilibrio)
 - ¿Packaging: 3,5% sobre el precio o un monto fijo por pedido? (Logística recomienda monto fijo.)
-- ¿El pedido de Bella de enero ya está hecho? ¿Qué incluye, por cuánto y en qué moneda factura Maxymova (USD o EUR)?
 - ¿Cuál es el plazo de entrega de Maxymova?
-- ¿Cuánto hay hoy en el banco y en Mercado Pago (disponible y por liberar)? Bases no guarda el saldo.
+- ¿Con qué correo se despacha y la tienda tiene envío gratis configurado? (45 de 66 pedidos de diciembre no cobraron envío.)
+- ¿En qué fechas libera Pago Nube los $380.352?

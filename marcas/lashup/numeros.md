@@ -28,15 +28,31 @@ Lectura: de julio a noviembre la pauta se multiplicó, pero las ventas no crecie
 ## Costos fijos mensuales (Bases, `fixed_costs`)
 | Concepto | Monto |
 |---|---|
-| Sueldo Ara | $300.000 |
-| Sueldo Fran | $100.000 |
+| Sueldo Ara | $300.000 (**Marina dijo el 20/12 que es $350.000**) |
+| Sueldo Fran | $100.000 (**Marina dijo el 20/12 que la única que cobra sueldo es Ara**) |
 | Monotributo (ARCA + IIBB) | $95.000 |
 | Combustible | $80.000 |
 | Plan Tiendanube | $27.000 |
 | Dominio y hosting | $8.500 por año |
 | **Total mensual aprox.** | **$602.700** |
 
-Falta cargar: el retiro de Marina y otros gastos (está como tarea).
+Retiro de Marina: $0 (dato del 20/12). Corregir en Bases el sueldo de Ara ($350.000) y sacar el de Fran: es un cambio en Bases y necesita el sí de Marina. Con esos cambios, los fijos quedan en unos $553.000 por mes.
+
+## Caja y deudas (dato de Marina, 20/12/2026; Marina pidió guardarlo)
+| Concepto | Monto | Detalle |
+|---|---|---|
+| Naranja X (cuenta de Lashup) | $280.360 | captura 20/12 |
+| Pago Nube, disponible | $44.536 | captura 20/12 |
+| Mercado Pago, disponible | $15.584 | captura 20/12 (el "adelanto disponible" de $102.946 es crédito, no saldo) |
+| **Disponible total** | **$340.480** | |
+| Pago Nube, futuros ingresos | $380.352 | fechas de liberación sin dato |
+| **Deuda:** Mercado Pago, Dinero Plus | $1.983.719 | se pidieron $1.730.000 el 16/12 para pagar a Plenitude. **Un solo pago el 13/01/2027.** |
+| **Deuda:** Browlash Essencials | ~$1.529.970 | mercadería de la factura del 19/12 (50 Probenefit y 50 Lashlock), sin pagar. No hay plazo; lo ideal para Marina es pagar antes de enero. |
+| **Deuda:** Fran | USD 600 + $1.000.000 | préstamo con el que se pagó el pedido de Maxymova del 17/12. Sin apuro. |
+| **A pagar cuando llegue:** traslado del pedido de Maxymova de Madrid a Carlos Paz | sin dato | depende del peso; se sabe cuando llegue a Madrid |
+
+- Marina no retira dinero de Lashup. Solo usa insumos para su propio trabajo de pestañas (no es mucho).
+- La única que cobra sueldo es Ara: $350.000 por mes.
 
 ## Objetivo
 - Margen mínimo del 25% por producto.

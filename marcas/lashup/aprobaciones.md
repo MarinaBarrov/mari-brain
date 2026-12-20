@@ -6,26 +6,15 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-20 · compras-importaciones · Pedido a Maxymova (los pedidos locales se postergan a enero)
-**20/12: Marina decidió no hacer los pedidos locales (Charito, Tienda Sofía, The Lion Beauty, Neicha II y Plenitude) hasta enero.** Los borradores siguen en el informe de compras para reactivarlos. Lo que queda para decidir es Maxymova.
-Borradores (lista y mensaje de cada uno): `reportes/compras/2026-12-20.md`. No se envió nada. No hay dato de caja de hoy: confirmar contra la caja antes de mandar. Cómo se revierte: hasta que el proveedor confirme, alcanza con avisarle que se cancela; después, depende de cada proveedor.
+### 2026-12-20 · gerente · Cargar en Tiendanube el stock real de Paso 2 BELLA monodosis
+- **Qué:** Marina confirmó que las monodosis están; Bases tiene 397 en registros viejos y la tienda muestra 0. Ara cuenta el 21/12 (separando sueltas y sets x10) y se carga ese número.
+- **Por qué:** vende ~118 monodosis por mes; 397 son ~$2M a precio de venta (estimación) y ~3 meses de cobertura. Sin Paso 2 también se frenó el Paso 1.
+- **Cómo se revierte:** volver el stock a 0.
 
-| Proveedor | Total | Cobertura | Impacto en la caja | Cuándo |
-|---|---|---|---|---|
-| Charito Ferrari | $185.488 | ~1,3 meses | Esta semana | Lun 21/12 |
-| Tienda Sofía | $54.900 | 1 mes | Esta semana | Lun 21/12 |
-| The Lion Beauty | $197.823 (~$214.000 si la lista subió) | 1 mes | Esta semana | Lun 21/12 |
-| Neicha II | $121.165 (confirmar con la lista de diciembre) | 1 mes | Esta semana | Lun 21/12 |
-| Plenitude (Oily) | $55.720 probable | 1 mes | En espera de tu decisión de precio | Hasta el 04/01 |
-| Maxymova | USD 787,94 ($1.309.002; $1.379.073 si es en EUR) + cargos de $358.000 a $558.000 cuando llega | 3 meses | Al pedir y a la llegada | Mar 22/12, condicionado al conteo de Ara y al estado del pedido de enero |
-
-**Caja (finanzas-caja, 20/12; detalle en `reportes/finanzas/2026-12-20.md`):** Bases no tiene saldo de banco ni de Mercado Pago, así que no se puede saber si la caja banca todo. Según el flujo neto (estimación), pagar todo el 21 y 22/12 necesita unos $1,8M disponibles, o unos $2,4M para que quede un mes de fijos de colchón. Los locales los cubre el flujo de la semana; el que necesita saldo es Maxymova. Según cuánto haya:
-- $2,4M o más: todo, como está arriba.
-- Entre $0,6M y $1,8M: los locales el lunes, y a Maxymova mandarle el pedido el 22/12 pidiendo pagar al despacho, o pagarlo la semana del 04/01 al 11/01.
-- Menos de $0,6M: el lunes solo Charito y Sofía ($240.388), TLB y Neicha la semana del 28/12, y Maxymova la semana del 11/01.
-Demorar Maxymova dos semanas cuesta unos $295.000 de venta (estimación). Reserva para la próxima importación: unos $200.000 por semana desde el 04/01.
-
-Además se piden tus sí sobre precios (para aplicar cuando llegue la mercadería): tubos Bella a ≥ $47.400, Supreme (tubos ≥ $53.800; Discovery y monodosis x5 ≥ $29.900), Oily Glue Balm a ~$23.440 y Mini Film a $2.400. El detalle está en el informe.
+### 2026-12-20 · gerente · Corregir costos fijos en Bases
+- **Qué:** en `fixed_costs`, sueldo de Ara de $300.000 a $350.000 y sacar el sueldo de Fran ($100.000). Retiro de Marina: $0.
+- **Por qué:** lo que dijo Marina el 20/12. Los fijos pasan de $602.708 a unos $552.700 y baja el punto de equilibrio.
+- **Cómo se revierte:** volver a los valores anteriores.
 
 ### 2026-12-20 · precios-margen · Precios de los rezagados (lo de Plenitude, Lashnol, Probenefit y Lashlock ya se aprobó el 20/12)
 Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo criterio que Marina eligió el 20/12 (con packaging del 3,5%), hay que recalcular.
