@@ -2,10 +2,34 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-20 · Precios al 25% con packaging para Plenitude, Lashnol, Probenefit y Lashlock
+- **Decisión:** llevar estos productos al 25% de margen contando comisiones de Bases (15,56%, con 9% de pauta) más packaging del 3,5%:
+  | Producto | Antes | Nuevo |
+  |---|---|---|
+  | Oily Glue Balm (Plenitude) | $19.999 | $25.400 |
+  | Full Btox (Plenitude) | $24.499 | $30.500 |
+  | Kit Lashnol Paso 1 + Paso 2 (pomos 10 ml) | $44.999 | $59.900 |
+  | Paso 1 LASHNOL 10 ml | $23.600 | $29.900 |
+  | Paso 2 LASHNOL 10 ml | $23.600 | $29.900 |
+  | Kit laminado One Step + Gel (Lashnol) | $46.600 | $59.800 |
+  | Probenefit 1.5 | $24.500 | $26.300 |
+  | Lashlock | $26.900 | $29.500 |
+- **Motivo:** con el costo corregido quedaban entre 7% y 21% (con packaging). En Plenitude se deja de lado la regla "+$500" porque no llega al 25%.
+- **Supuesto:** el costo de Plenitude está corregido por el descuento duplicado de la factura del 26/11 (estimación hasta que Fran lo confirme).
+- **Quién la tomó:** Marina.
+- **Cómo se revierte:** volver a la columna "Antes" en Tiendanube.
+- **Cómo sabremos si funcionó:** unidades vendidas en los 30 días siguientes contra los 30 anteriores (Oily 12, Btox 9, kit Lashnol 6, Probenefit 16, Lashlock 4) y margen en pesos de cada uno.
+- **Resultado:** (completar; falta aplicarlo en la tienda)
+
+## 2026-12-20 · Aviso de fiestas aprobado
+- **Decisión:** publicar la versión 2 del aviso (en `reportes/logistica/2026-12-20.md`) en la tienda y en la comunidad de WhatsApp.
+- **Quién la tomó:** Marina.
+- **Resultado:** (completar; falta publicarlo)
+
 ## 2026-12-20 · Despachos de fiestas
 - **Decisión:** se despacha todos los días excepto los domingos, el 25/12 y el 1/1 (también el 24 y el 31/12).
 - **Quién la tomó:** Marina.
-- **Pendiente:** aprobar el texto para la tienda y la comunidad; confirmar el delivery en Carlos Paz y el horario de corte.
+- **Pendiente:** confirmar el delivery en Carlos Paz y el horario de corte.
 
 ## 2026-12-20 · Pedidos locales recién en enero
 - **Decisión:** no se hacen los pedidos a Charito, Tienda Sofía, The Lion Beauty, Neicha II ni Plenitude hasta enero. Se rechaza la propuesta de compras del 20/12 (unos $560.000).

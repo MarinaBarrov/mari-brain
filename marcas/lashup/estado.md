@@ -16,13 +16,13 @@
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia no lee precios en la mayoría de las tiendas.
 - Tareas abiertas en Bases: 13 (Fran 6, Ara 6, Marina 1), bajaron de 26 el 20/12. Todavía arriba del tope de 12 y de 5 por persona.
-- `aprobaciones.md` tiene 9 ítems del 20/12. El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1) y postergó los pedidos locales a enero. Lo más urgente es aprobar el texto del aviso de fiestas para publicarlo el 21/12.
+- `aprobaciones.md` tiene 9 ítems del 20/12. El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1) y postergó los pedidos locales a enero. El mismo día aprobó el aviso de fiestas (versión 2) y los precios al 25% con packaging de Plenitude, Lashnol, Probenefit y Lashlock; falta aplicarlos en la tienda.
 
 ## Próximos pasos
 1. [ ] Bajar las tareas abiertas a 12 como máximo (hoy 13; el 20/12 se pasaron 12 a agentes y se cerró 1).
 2. [ ] Que Fran corrija el pack_factor y los costos de importación. Sin eso, ningún margen es confiable.
 3. [ ] Llevar el piso de margen de Bases al 25% (en `aprobaciones.md`).
-4. [ ] Que Marina apruebe o rechace los precios al 25% de Plenitude, Lashnol y Probenefit (en `aprobaciones.md`).
+4. [ ] Aplicar en Tiendanube los precios al 25% de Plenitude, Lashnol, Probenefit y Lashlock que aprobó Marina el 20/12 (ver `decisiones.md`).
 5. [ ] Definir la pauta de enero (salir a buscar clientas nuevas) con un tope de CPA.
 6. [ ] Preparar la llegada de la importación de Bella en enero: pedido de reposición armado, falta el conteo de Paso 2 BELLA y saber si el pedido de enero ya está hecho.
 7. [ ] Pasar el gerente diario a esta carpeta y desactivar la tarea programada vieja.
