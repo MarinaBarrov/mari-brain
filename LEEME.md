@@ -17,7 +17,7 @@
     cd marcas/club-vicla
     claude
 
-Para los anillos de Mati, la carpeta es `marcas/anillos-mati`. Para Lashup, `marcas/lashup` (ahí además están `/parte-diario` y `/revision-semanal`).
+Para los anillos de Mati, la carpeta es `marcas/anillos-mati`. Para Lashup, `marcas/lashup` (ahí además están `/parte-diario`, `/revision-semanal` y `/aprobaciones`).
 
 - `/inicio` al empezar
 - `/anuncios` para crear piezas

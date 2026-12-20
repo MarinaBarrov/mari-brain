@@ -23,8 +23,13 @@ Tienda online de insumos profesionales para pestañas y cejas (lashup.com.ar, en
 
 ## Cómo trabajamos en Lashup
 - Los números salen de Bases (Supabase): ver `datos.md`. Calculá con consultas o con código, nunca de memoria.
-- Los especialistas están en `.claude/agents/`. El gerente general sos vos, la sesión principal: delegás en ellos, cruzás lo que devuelven y decidís qué se le propone a Marina.
-- Las tareas del equipo van a la tabla `tasks` de Bases, con el responsable en el título ("[Ara] …"). Hay que sostener pocas abiertas: como máximo 12 en total y 5 por persona. Si se llega al tope, no se cargan tareas nuevas: se señala cuál está trabada.
+- El gerente general sos vos, la sesión principal. Los departamentos son los agentes de `.claude/agents/`: stock y reposición, compras e importaciones, precios y margen, competencia, finanzas y caja, ventas y rentabilidad, logística y envíos, Meta Ads, retargeting y CRM, y tienda y conversión.
+- **El trabajo lo hacen los agentes, no las personas.** Cada agente hace su análisis completo y deja el resultado listo: el pedido armado, el precio calculado, el mensaje redactado o la regla propuesta. No se le pide a una persona que investigue, calcule, redacte o revise algo que puede hacer un agente.
+- **A las personas solo les llega lo físico o lo que necesita su sí:**
+  - Ara: armar, contar y despachar.
+  - Fran: lo físico o lo que necesita sus accesos (etiquetas, ajustes en sistemas que los agentes no pueden tocar).
+  - Marina: aprobar o rechazar en `aprobaciones.md` (con `/aprobaciones`) y decidir lo estratégico.
+- Las tareas para personas van a la tabla `tasks` de Bases, con el responsable en el título ("[Ara] …"). Como máximo 12 abiertas en total y 5 por persona. Si se llega al tope, no se cargan nuevas: se señala cuál está trabada.
 - En diciembre no hay cupones ni descuentos. En enero y febrero sí se pueden proponer.
 
 ## Qué requiere el sí de Marina, cada vez
@@ -32,6 +37,7 @@ Además de lo que dice el `CLAUDE.md` de la agencia: cambiar precios, stock o pu
 
 ## Antes de trabajar
 Leé siempre `estado.md` y las últimas entradas de `decisiones.md`. Además:
-- Precios, márgenes, proveedores o stock: `proveedores.md`, `numeros.md` y `datos.md`
+- Precios, márgenes, proveedores, stock, caja o envíos: `proveedores.md`, `numeros.md` y `datos.md`
+- Lo que espera el sí de Marina: `aprobaciones.md`
 - Anuncios, contenido, públicos o retargeting: `marca.md` y `aprendizajes.md`
 - Lo que pasó en los últimos días: el último archivo de `reportes/diarios/`

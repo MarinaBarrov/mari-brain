@@ -16,7 +16,7 @@
 - Hay 26 tareas del gerente abiertas en Bases, demasiadas para un equipo de 3.
 
 ## Próximos pasos
-1. [ ] Bajar las tareas abiertas a 12 como máximo: Marina elige cuáles quedan y el resto se cierra o se pasa a enero.
+1. [ ] Bajar las tareas abiertas a 12 como máximo. Desde el 20/12, el parte pasa a los agentes las tareas que no son físicas (calcular, decidir precios, redactar) y deja el resultado en `aprobaciones.md`.
 2. [ ] Que Fran corrija el pack_factor y los costos de importación. Sin eso, ningún margen es confiable.
 3. [ ] Llevar el piso de margen de Bases al 25%.
 4. [ ] Que Marina decida qué hacer con los márgenes de Plenitude, Lashnol y Probenefit.
