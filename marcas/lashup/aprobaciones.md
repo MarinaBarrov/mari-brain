@@ -18,6 +18,12 @@ Borradores (lista y mensaje de cada uno): `reportes/compras/2026-12-20.md`. No s
 | Plenitude (Oily) | $55.720 probable | 1 mes | En espera de tu decisión de precio | Hasta el 04/01 |
 | Maxymova | USD 787,94 ($1.309.002; $1.379.073 si es en EUR) + cargos de $358.000 a $558.000 cuando llega | 3 meses | Al pedir y a la llegada | Mar 22/12, condicionado al conteo de Ara y al estado del pedido de enero |
 
+**Caja (finanzas-caja, 20/12; detalle en `reportes/finanzas/2026-12-20.md`):** Bases no tiene saldo de banco ni de Mercado Pago, así que no se puede saber si la caja banca todo. Según el flujo neto (estimación), pagar todo el 21 y 22/12 necesita unos $1,8M disponibles, o unos $2,4M para que quede un mes de fijos de colchón. Los locales los cubre el flujo de la semana; el que necesita saldo es Maxymova. Según cuánto haya:
+- $2,4M o más: todo, como está arriba.
+- Entre $0,6M y $1,8M: los locales el lunes, y a Maxymova mandarle el pedido el 22/12 pidiendo pagar al despacho, o pagarlo la semana del 04/01 al 11/01.
+- Menos de $0,6M: el lunes solo Charito y Sofía ($240.388), TLB y Neicha la semana del 28/12, y Maxymova la semana del 11/01.
+Demorar Maxymova dos semanas cuesta unos $295.000 de venta (estimación). Reserva para la próxima importación: unos $200.000 por semana desde el 04/01.
+
 Además se piden tus sí sobre precios (para aplicar cuando llegue la mercadería): tubos Bella a ≥ $47.400, Supreme (tubos ≥ $53.800; Discovery y monodosis x5 ≥ $29.900), Oily Glue Balm a ~$23.440 y Mini Film a $2.400. El detalle está en el informe.
 
 ### 2026-12-20 · logistica-envios · Fechas de despacho de fiestas y aviso en la tienda y en la comunidad (URGENTE: publicar el lun 21/12 temprano)

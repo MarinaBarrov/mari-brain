@@ -34,3 +34,4 @@
 - ¿Packaging: 3,5% sobre el precio o un monto fijo por pedido? (Logística recomienda monto fijo.)
 - ¿El pedido de Bella de enero ya está hecho? ¿Qué incluye, por cuánto y en qué moneda factura Maxymova (USD o EUR)?
 - ¿Cuál es el plazo de entrega de Maxymova?
+- ¿Cuánto hay hoy en el banco y en Mercado Pago (disponible y por liberar)? Bases no guarda el saldo.
