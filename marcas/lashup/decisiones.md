@@ -37,7 +37,7 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 - **Quién la tomó:** Marina.
 - **Cómo se revierte:** volver a la columna "Antes" en Tiendanube.
 - **Cómo sabremos si funcionó:** unidades vendidas en los 30 días siguientes contra los 30 anteriores (Oily 12, Btox 9, kit Lashnol 6, Probenefit 16, Lashlock 4) y margen en pesos de cada uno.
-- **Resultado (20/12):** se cargaron en la tienda precios distintos de los aprobados en 7 de los 8 productos. Solo Probenefit quedó en $26.300. Quedaron así: Oily $22.400, Btox $26.500, Kit Lashnol $47.900, Paso 1 y Paso 2 Lashnol $25.900, One Step $49.800 y Lashlock $27.500. Con packaging, esos precios dejan entre 11% y 21% de margen. Falta que Marina diga si fue a propósito.
+- **Resultado (20/12):** se cargaron en la tienda precios distintos de los aprobados en 7 de los 8 productos. Solo Probenefit quedó en $26.300. Quedaron así: Oily $22.400, Btox $26.500, Kit Lashnol $47.900, Paso 1 y Paso 2 Lashnol $25.900, One Step $49.800 y Lashlock $27.500. Con packaging, esos precios dejan entre 11% y 21% de margen. **Marina confirmó el 20/12 que fue a propósito:** quedan esos precios, debajo del 25% salvo Probenefit, como excepción decidida por ella.
 
 ## 2026-12-20 · Aviso de fiestas aprobado
 - **Decisión:** publicar la versión 2 del aviso (en `reportes/logistica/2026-12-20.md`) en la tienda y en la comunidad de WhatsApp.
