@@ -16,7 +16,7 @@
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia no lee precios en la mayoría de las tiendas.
 - Tareas abiertas en Bases: 13 (Fran 6, Ara 6, Marina 1), bajaron de 26 el 20/12. Todavía arriba del tope de 12 y de 5 por persona.
-- `aprobaciones.md` tiene 9 ítems del 20/12; el más urgente son las fechas de fiestas (publicar el 21/12).
+- `aprobaciones.md` tiene 9 ítems del 20/12. El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1) y postergó los pedidos locales a enero. Lo más urgente es aprobar el texto del aviso de fiestas para publicarlo el 21/12.
 
 ## Próximos pasos
 1. [ ] Bajar las tareas abiertas a 12 como máximo (hoy 13; el 20/12 se pasaron 12 a agentes y se cerró 1).

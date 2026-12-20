@@ -2,6 +2,17 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-20 · Despachos de fiestas
+- **Decisión:** se despacha todos los días excepto los domingos, el 25/12 y el 1/1 (también el 24 y el 31/12).
+- **Quién la tomó:** Marina.
+- **Pendiente:** aprobar el texto para la tienda y la comunidad; confirmar el delivery en Carlos Paz y el horario de corte.
+
+## 2026-12-20 · Pedidos locales recién en enero
+- **Decisión:** no se hacen los pedidos a Charito, Tienda Sofía, The Lion Beauty, Neicha II ni Plenitude hasta enero. Se rechaza la propuesta de compras del 20/12 (unos $560.000).
+- **Quién la tomó:** Marina.
+- **Riesgo anotado:** según stock-reposicion, el Kit Paso 1 y 2 de Charito (7 u, vende ~12/mes) y el adhesivo Lomansa (6 u, vende ~10/mes) alcanzan para unos 17–18 días: se agotarían alrededor del 6–7/1.
+- **Cómo sabremos si funcionó:** quiebres de esos productos antes de que entre el pedido de enero.
+
 ## 2026-12-20 · Lashup pasa a ser una marca de la agencia en Mari Brain
 - **Decisión:** el cerebro de Lashup vive en `agencia/marcas/lashup`, con especialistas propios, y todo se sube a un repo privado de GitHub.
 - **Motivo:** las corridas del gerente quedaban en conversaciones sueltas, sin memoria entre un día y otro.

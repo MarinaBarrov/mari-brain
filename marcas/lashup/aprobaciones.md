@@ -6,7 +6,8 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-20 · compras-importaciones · Pedidos a proveedores antes de las fiestas
+### 2026-12-20 · compras-importaciones · Pedido a Maxymova (los pedidos locales se postergan a enero)
+**20/12: Marina decidió no hacer los pedidos locales (Charito, Tienda Sofía, The Lion Beauty, Neicha II y Plenitude) hasta enero.** Los borradores siguen en el informe de compras para reactivarlos. Lo que queda para decidir es Maxymova.
 Borradores (lista y mensaje de cada uno): `reportes/compras/2026-12-20.md`. No se envió nada. No hay dato de caja de hoy: confirmar contra la caja antes de mandar. Cómo se revierte: hasta que el proveedor confirme, alcanza con avisarle que se cancela; después, depende de cada proveedor.
 
 | Proveedor | Total | Cobertura | Impacto en la caja | Cuándo |
@@ -26,11 +27,10 @@ Demorar Maxymova dos semanas cuesta unos $295.000 de venta (estimación). Reserv
 
 Además se piden tus sí sobre precios (para aplicar cuando llegue la mercadería): tubos Bella a ≥ $47.400, Supreme (tubos ≥ $53.800; Discovery y monodosis x5 ≥ $29.900), Oily Glue Balm a ~$23.440 y Mini Film a $2.400. El detalle está en el informe.
 
-### 2026-12-20 · logistica-envios · Fechas de despacho de fiestas y aviso en la tienda y en la comunidad (URGENTE: publicar el lun 21/12 temprano)
-- **Qué:** último despacho nacional antes de Navidad mar 22/12 (pagados hasta lun 21/12 a las 12 h); sin despacho ni delivery 24, 25 y 31/12 y 1/1; delivery en Carlos Paz 21–23/12 y 28–30/12; último despacho del año mié 30/12; se vuelve lun 4/1. Texto para la tienda y texto para la comunidad de WhatsApp listos.
-- **Por qué:** la tienda no informa ninguna fecha y faltan 4 días para Nochebuena. Fuera de Córdoba ya no se puede asegurar la llegada antes del 24.
-- **Falta que confirmes:** el corte de las 12 h, si se despacha los sábados 26/12 y 2/1, y qué correo se usa. Los plazos de correo son estimación, no dato de Lashup.
-- **Costo:** ninguno. Lo publica Fran (tienda) y lo manda Ara o vos (comunidad).
+### 2026-12-20 · logistica-envios · Publicar el aviso de fiestas en la tienda y en la comunidad (URGENTE: lun 21/12)
+- **Fechas confirmadas por Marina el 20/12:** se despacha todos los días excepto los domingos, el 25/12 y el 1/1.
+- **Qué falta aprobar:** el texto (versión 2) para que Fran lo publique en la tienda y para mandarlo a la comunidad.
+- **Falta confirmar:** si el delivery en Carlos Paz sigue los mismos días y si hay horario de corte.
 - **Borrador:** `reportes/logistica/2026-12-20.md`.
 - **Cómo se revierte:** se borra el aviso de la tienda y se manda una corrección a la comunidad.
 
