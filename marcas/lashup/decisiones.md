@@ -38,5 +38,4 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 - **Quién la tomó:** Marina.
 
 # Propuestas pendientes de aprobación
-- Tope de CPA de $11.000 por clienta nueva para la pauta de enero.
-- Combos de temporada para mover los $8,1M de stock sin ventas en 90 días.
+Desde el 20/12 las propuestas pendientes están en `aprobaciones.md` (tope de CPA de $11.000 y plan del stock inmovilizado incluidos).
