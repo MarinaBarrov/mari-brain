@@ -13,7 +13,13 @@ Formato:
 
 ---
 
-Todavía no hay decisiones confirmadas.
+## 2026-12-13 · Pausa de la campaña armada por la agencia anterior
+- **Decisión:** desactivar el conjunto "publico Vcp + alrededores" de "CAMPAÑA WHATSAPP". Desde el 14/12 la cuenta no tiene anuncios activos. Marina empieza con su propia pauta en enero de 2027.
+- **Motivo:** la estructura la había armado otra agencia.
+- **Quién la tomó:** Marina (confirmado el 16/12/2026).
+- **Antes de la pausa:** del 2 al 13/12 se gastaron $38.294 y hubo 37 conversaciones iniciadas, a $1.035 cada una (dato de Meta). Es la referencia para comparar con la pauta de enero.
+- **Cómo sabremos si funcionó:** no aplica. Sí hay que separar en el embudo de diciembre y enero las consultas que llegan sin pauta.
+- **Resultado:** (completar)
 
 # Propuestas pendientes de aprobación
 

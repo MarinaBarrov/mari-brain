@@ -3,6 +3,7 @@
 Espacio de actividad física orientado a la salud, en Villa Carlos Paz, para todas las edades. Abrió el 12/05/2026. Dueño y contacto: Bruno Pascualetti.
 
 ## Lo esencial
+- **Cuenta publicitaria de Meta:** se llama "Vic Lamont" (ID 1039628735737115). Lo confirmó Marina el 16/12/2026.
 - **Objetivo a 3 meses (dicho el 25/11/2026):** pasar de 150 a 190-200 alumnos.
 - **Servicio principal para pauta:** Athletic Fitness (adultos). Es casi la mitad de los socios y el que más lugar tiene para crecer.
 - **Recorrido de venta:** anuncio → WhatsApp → clase de prueba → membresía.

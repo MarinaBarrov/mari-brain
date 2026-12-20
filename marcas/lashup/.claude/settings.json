@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Supabase__execute_sql",
+      "mcp__claude_ai_Supabase__list_tables",
+      "mcp__claude_ai_Facebook_MCP__ads_get_ad_accounts",
+      "mcp__claude_ai_Facebook_MCP__ads_get_ad_entities",
+      "mcp__claude_ai_Facebook_MCP__ads_get_errors",
+      "mcp__claude_ai_Facebook_MCP__ads_account_get_activity_logs",
+      "mcp__claude_ai_Facebook_MCP__ads_get_creatives",
+      "mcp__claude_ai_Facebook_MCP__ads_get_ad_account_custom_audiences",
+      "mcp__claude_ai_Facebook_MCP__ads_get_custom_audience",
+      "mcp__claude_ai_Facebook_MCP__ads_get_dataset_quality",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_list_catalogs",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_get_diagnostics",
+      "mcp__claude_ai_Facebook_MCP__ads_insights_performance_trend",
+      "mcp__claude_ai_Facebook_MCP__ads_library_search",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}

@@ -13,7 +13,11 @@
 Fuente: análisis de los informes `reporte_club_vicla.pdf` y "Informe de consultas y clases de prueba, 1 al 13 de diciembre". **Faltan los PDF originales en `reportes/`.**
 
 ## Próximos pasos
-1. [ ] Revisar el cobro rechazado, el saldo pendiente y si los anuncios están activos
+1. [ ] Revisar el cobro rechazado, el saldo pendiente y si los anuncios están activos. **16/12/2026, lectura de Meta (cuenta "Vic Lamont", ID 1039628735737115):**
+   - Cobro: el 7/12 la cuenta pasó a período de gracia a las 16:52 y volvió a activa a las 17:23, tras 4 cobros (≈ $18.740 en total). El 13/12 se cobraron otros ≈ $18.740 sin problemas. **El cobro rechazado está resuelto.**
+   - Entrega: el conjunto "publico Vcp + alrededores" se desactivó el 13/12 a las 10:39, con el usuario de Marina (Power Editor). Desde el 14/12 no hay gasto. La campaña figura activa, pero no entrega. **Fue a propósito:** la había armado otra agencia y Marina empieza su pauta en enero (ver `decisiones.md`).
+   - Del 2 al 13/12: $38.294 gastados y 37 conversaciones iniciadas, a $1.035 cada una. Ver detalle en el chat del 16/12.
+1b. [ ] Ordenar los accesos (lectura del 16/12/2026). En el portafolio "Vic LaMont" están Marina (administradora), Candelaria Castillo (administradora y finanzas) y "Ryze Corp" (administradora, sin mail), y no hay agencias asociadas. Marina confirmó el 16/12 que "Ryze Corp" es el usuario de Bruno (ya es administrador) y que la tarjeta cargada es de Bruno. Pendiente: sacar a Candelaria, que es de la agencia anterior y revisar los accesos directos a la cuenta publicitaria.
 2. [ ] Definir una respuesta automática de fin de semana: para quién es y qué edad tiene
 3. [ ] Preparar 3 o 4 anuncios nuevos, al menos uno para familias
 4. [ ] Corregir el nombre del público "356D"
