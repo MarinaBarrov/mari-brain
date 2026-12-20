@@ -14,6 +14,7 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 - **Quién la tomó:** Marina.
 - **Precio del kit (Marina, 20/12):** $47.400 (15% menos que comprarlos por separado a $55.800; margen ~15% con pauta incluida, ~24% sin pauta). Costo de los dos ~$31.200.
 - **Cómo sabremos si funcionó:** kits vendidos y unidades de Lashlock en stock a fin de enero.
+- **Hecho el 20/12:** kit publicado con 25 unidades (https://www.lashup.com.ar/productos/kit-lashlock-probenefit-1-5-lnh80/). Probenefit y Lashlock quedaron con 25 unidades sueltas cada uno. Falta cargar el peso y las medidas del kit.
 
 ## 2026-12-20 · No se hace el pedido de reposición a Maxymova que propuso compras
 - **Decisión:** se descarta el pedido de $1,31M que había armado compras-importaciones. Ya hay un pedido del 17/12, pagado, que llega en enero (ver `proveedores.md`). **Corrección del 20/12:** no hay monodosis de Paso 2 BELLA en el depósito; las 397 de Bases son registros viejos. Paso 2 BELLA sigue agotado hasta que llegue el pedido (trae 30 tubos de 10 ml).
@@ -36,12 +37,12 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 - **Quién la tomó:** Marina.
 - **Cómo se revierte:** volver a la columna "Antes" en Tiendanube.
 - **Cómo sabremos si funcionó:** unidades vendidas en los 30 días siguientes contra los 30 anteriores (Oily 12, Btox 9, kit Lashnol 6, Probenefit 16, Lashlock 4) y margen en pesos de cada uno.
-- **Resultado:** (completar; falta aplicarlo en la tienda)
+- **Resultado (20/12):** se cargaron en la tienda precios distintos de los aprobados en 7 de los 8 productos. Solo Probenefit quedó en $26.300. Quedaron así: Oily $22.400, Btox $26.500, Kit Lashnol $47.900, Paso 1 y Paso 2 Lashnol $25.900, One Step $49.800 y Lashlock $27.500. Con packaging, esos precios dejan entre 11% y 21% de margen. Falta que Marina diga si fue a propósito.
 
 ## 2026-12-20 · Aviso de fiestas aprobado
 - **Decisión:** publicar la versión 2 del aviso (en `reportes/logistica/2026-12-20.md`) en la tienda y en la comunidad de WhatsApp.
 - **Quién la tomó:** Marina.
-- **Resultado:** (completar; falta publicarlo)
+- **Resultado:** publicado el 20/12 en la barra de anuncios. Reemplazó los avisos "ENVIOS A TODO EL PAÍS" y "DESPACHAMOS ENTRE 24 Y 48 HS HABILES".
 
 ## 2026-12-20 · Despachos de fiestas
 - **Decisión:** se despacha todos los días excepto los domingos, el 25/12 y el 1/1 (también el 24 y el 31/12).

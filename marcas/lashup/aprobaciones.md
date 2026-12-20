@@ -6,10 +6,6 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-20 · gerente · Publicar el kit Lashlock + Probenefit a $47.400
-- **Precio aprobado por Marina el 20/12.** Falta aprobar quién lo publica en Tiendanube (Ara o Fran) y con cuántas unidades: se sugieren 25 kits, para que queden 25 Probenefit sueltos (vende 16 por mes solo).
-- **Cómo se revierte:** despublicar el kit.
-
 ### 2026-12-20 · gerente · Corregir costos fijos en Bases
 - **Qué:** en `fixed_costs`, sueldo de Ara de $300.000 a $350.000 y sacar el sueldo de Fran ($100.000). Retiro de Marina: $0.
 - **Por qué:** lo que dijo Marina el 20/12. Los fijos pasan de $602.708 a unos $552.700 y baja el punto de equilibrio.
