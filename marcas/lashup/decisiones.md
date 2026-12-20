@@ -2,6 +2,13 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-20 · Regla de compras de enero a marzo de 2027
+- **Decisión:** no se compra nada que no se haya vendido. Cada reposición sale de lo que ya rota, con cobertura de un mes como máximo, y se paga con lo que entra, sin crédito. El stock parado se convierte en plata con kits y combos desde enero.
+- **Motivo:** operar deja plata (margen de contribución estimado de ~37,6%), pero hay $8,38M a costo sin ventas en 90 días contra $340.480 en caja, y ese stock se financió con deuda cara: el crédito de Mercado Pago cuesta $253.719 de interés en menos de un mes. Además, la importación vía Madrid suma IVA español (21%) y el traslado, que no están en los costos de Bases.
+- **Quién la tomó:** Marina.
+- **Cómo sabremos si funcionó:** la caja al 13/01 alcanza para el crédito sin pedir otro; el stock inmovilizado baja mes a mes; no entra deuda nueva hasta marzo.
+- **Resultado:** (completar a fin de marzo)
+
 ## 2026-12-20 · Lashlock: no se devuelve a Browlash; se arman kits con Probenefit
 - **Decisión:** el Lashlock sobrante (entraron 50, se venden unos 4 por mes) no se devuelve. Se arman kits Lashlock + Probenefit con menos margen para que se vendan. Es una excepción al 25% que decidió Marina.
 - **Quién la tomó:** Marina.

@@ -3,7 +3,7 @@
 Última actualización: 20/12/2026 (parte diario), con datos de Bases hasta el 19/12/2026.
 
 ## Situación
-- **Caja (20/12, dato de Marina):** $340.480 disponibles (Naranja X $280.360, Pago Nube $44.536, Mercado Pago $15.584), más $380.352 por liberar en Pago Nube. **Vencimientos:** crédito de Mercado Pago, $1.983.719 en un solo pago el 13/01. Browlash, ~$1,53M (ideal antes de enero). Fran, USD 600 + $1M sin apuro. Además, el traslado de Maxymova de Madrid a Carlos Paz (sin dato). Detalle en `numeros.md`. **La prioridad es llegar al 13/01 con la plata del crédito.**
+- **Caja (20/12, dato de Marina):** $340.480 disponibles (Naranja X $280.360, Pago Nube $44.536, Mercado Pago $15.584), más $380.352 por liberar en Pago Nube. **Vencimientos:** crédito de Mercado Pago, $1.983.719 en un solo pago el 13/01. Browlash, ~$1,53M (ideal antes de enero). Fran, USD 600 + $1M sin apuro. Además, el traslado de Maxymova de Madrid a Carlos Paz (sin dato). Detalle en `numeros.md`. **La prioridad es llegar al 13/01 con la plata del crédito.** De enero a marzo rige la regla de compras: solo lo que rota, un mes de cobertura, sin crédito.
 - Diciembre al 19: $4.771.585 en 66 pedidos, sin pauta en Meta (+30% contra nov 1–19; −10% contra dic 2025). Proyección de cierre: ~$5,9M (estimación). Punto de equilibrio estimado: ~$1,6M/mes sin pauta, sin contar el retiro de Marina. Estrategia del mes: retargeting a público tibio y caliente por WhatsApp. No se usan cupones en diciembre.
 - La tienda vende, pero no deja ganancia. El gerente diario (tarea programada desde el 13/12) encontró varias causas posibles:
   - Costos incompletos o mal calculados: falla el pack_factor, faltan los cargos de importación y hay variantes que se venden sin costo cargado.
