@@ -8,7 +8,7 @@
 - La tienda vende, pero no deja ganancia. El gerente diario (tarea programada desde el 13/12) encontró varias causas posibles:
   - Costos incompletos o mal calculados: falla el pack_factor, faltan los cargos de importación y hay variantes que se venden sin costo cargado.
   - Plenitude, Lashnol y Probenefit quedan con un margen de entre 10% y 16% una vez corregido el costo.
-  - Envíos que paga Lashup y no se cobran: 45 de 66 pedidos de diciembre sin envío cobrado (antes se contaban 38, hasta el 16/12). Pasa todos los meses (sep 44, oct 38, nov 44).
+  - Envíos: **descartado como fuga grande (20/12).** De los 45 pedidos de diciembre sin envío cobrado, 11 son envío gratis por compras de más de $100.000 (Correo Argentino a sucursal; unos $90.000 por mes, estimación) y 34 son entregas en Carlos Paz (según Marina).
   - $8,38M a costo en stock sin ventas en 90 días (recalculado el 20/12; antes $8,1M). De eso, $1,68M son 12 kits ocultos que quizás no están armados y $0,85M se compró hace menos de 30 días.
   - La factura de Plenitude del 26/11 tiene el descuento aplicado dos veces (estimación fuerte): Oily Glue Balm y Full Btox están en ~14% de margen, no en ~36%.
   - De julio a noviembre se gastó mucho más en pauta y no entraron más clientas.
@@ -33,5 +33,4 @@
 - ¿Cuál es la cuenta publicitaria de Meta de Lashup?
 - ¿Packaging: 3,5% sobre el precio o un monto fijo por pedido? (Logística recomienda monto fijo.)
 - ¿Cuál es el plazo de entrega de Maxymova?
-- Envío gratis: pedidos de más de $100.000 por Correo Argentino a sucursal (dato de Marina, 20/12). En diciembre, 11 de 17 pedidos de más de $100.000 no cobraron envío. ¿Los 34 pedidos de menos de $100.000 sin envío cobrado son retiros o delivery en Carlos Paz?
 - ¿En qué fechas libera Pago Nube los $380.352?

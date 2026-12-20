@@ -53,7 +53,7 @@ Retiro de Marina: $0 (dato del 20/12). Corregir en Bases el sueldo de Ara ($350.
 
 - Marina no retira dinero de Lashup. Solo usa insumos para su propio trabajo de pestañas (no es mucho).
 - La única que cobra sueldo es Ara: $350.000 por mes. No cobra aguinaldo.
-- Envío gratis: en pedidos de más de $100.000, por Correo Argentino a sucursal. Lo paga Lashup.
+- Envío gratis: en pedidos de más de $100.000, por Correo Argentino a sucursal. Lo paga Lashup (11 envíos en diciembre al 19/12). Los pedidos sin envío de menos de $100.000 son entregas en Carlos Paz.
 
 ## Objetivo
 - Margen mínimo del 25% por producto.
