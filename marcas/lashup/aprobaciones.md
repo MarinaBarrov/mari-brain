@@ -6,10 +6,9 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-20 · gerente · Cargar en Tiendanube el stock real de Paso 2 BELLA monodosis
-- **Qué:** Marina confirmó que las monodosis están; Bases tiene 397 en registros viejos y la tienda muestra 0. Ara cuenta el 21/12 (separando sueltas y sets x10) y se carga ese número.
-- **Por qué:** vende ~118 monodosis por mes; 397 son ~$2M a precio de venta (estimación) y ~3 meses de cobertura. Sin Paso 2 también se frenó el Paso 1.
-- **Cómo se revierte:** volver el stock a 0.
+### 2026-12-20 · gerente · Publicar el kit Lashlock + Probenefit a $47.400
+- **Precio aprobado por Marina el 20/12.** Falta aprobar quién lo publica en Tiendanube (Ara o Fran) y con cuántas unidades: se sugieren 25 kits, para que queden 25 Probenefit sueltos (vende 16 por mes solo).
+- **Cómo se revierte:** despublicar el kit.
 
 ### 2026-12-20 · gerente · Corregir costos fijos en Bases
 - **Qué:** en `fixed_costs`, sueldo de Ara de $300.000 a $350.000 y sacar el sueldo de Fran ($100.000). Retiro de Marina: $0.

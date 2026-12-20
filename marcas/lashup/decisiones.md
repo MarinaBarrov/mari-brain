@@ -5,11 +5,11 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 ## 2026-12-20 · Lashlock: no se devuelve a Browlash; se arman kits con Probenefit
 - **Decisión:** el Lashlock sobrante (entraron 50, se venden unos 4 por mes) no se devuelve. Se arman kits Lashlock + Probenefit con menos margen para que se vendan. Es una excepción al 25% que decidió Marina.
 - **Quién la tomó:** Marina.
-- **Pendiente:** definir el precio del kit.
+- **Precio del kit (Marina, 20/12):** $47.400 (15% menos que comprarlos por separado a $55.800; margen ~15% con pauta incluida, ~24% sin pauta). Costo de los dos ~$31.200.
 - **Cómo sabremos si funcionó:** kits vendidos y unidades de Lashlock en stock a fin de enero.
 
 ## 2026-12-20 · No se hace el pedido de reposición a Maxymova que propuso compras
-- **Decisión:** se descarta el pedido de $1,31M que había armado compras-importaciones. Ya hay un pedido del 17/12, pagado, que llega en enero (ver `proveedores.md`). Además, las monodosis de Paso 2 BELLA existen: Marina confirmó que las 397 que figuran en Bases están, así que falta contarlas y cargarlas en la tienda.
+- **Decisión:** se descarta el pedido de $1,31M que había armado compras-importaciones. Ya hay un pedido del 17/12, pagado, que llega en enero (ver `proveedores.md`). **Corrección del 20/12:** no hay monodosis de Paso 2 BELLA en el depósito; las 397 de Bases son registros viejos. Paso 2 BELLA sigue agotado hasta que llegue el pedido (trae 30 tubos de 10 ml).
 - **Quién la tomó:** Marina.
 
 ## 2026-12-20 · Precios al 25% con packaging para Plenitude, Lashnol, Probenefit y Lashlock

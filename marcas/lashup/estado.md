@@ -13,7 +13,7 @@
   - La factura de Plenitude del 26/11 tiene el descuento aplicado dos veces (estimación fuerte): Oily Glue Balm y Full Btox están en ~14% de margen, no en ~36%.
   - De julio a noviembre se gastó mucho más en pauta y no entraron más clientas.
   - En Bases el piso de margen está en 5% y no en el 25% que fijó Marina, así que no salta ninguna alerta.
-- Paso 2 BELLA figura en 0 en la tienda desde el 04/12, pero Marina confirmó el 20/12 que las monodosis están (Bases tiene 397). Falta que Ara las cuente y cargarlas. Diferencias de stock entre Bases y la tienda: Paso 2 Bella y adhesivos Neicha Elite. Lo de The Lion Beauty quedó resuelto (20/12).
+- Paso 2 BELLA agotado desde el 04/12 (~$590.000/mes de venta perdida, estimación). No hay en el depósito (las 397 de Bases son registros viejos, confirmado por Marina el 20/12) y Maxymova no tenía monodosis. El pedido de enero trae 30 tubos de 10 ml. Diferencias de stock entre Bases y la tienda: Paso 2 Bella y adhesivos Neicha Elite. Lo de The Lion Beauty quedó resuelto (20/12).
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia no lee precios en la mayoría de las tiendas.
 - Tareas abiertas en Bases: 13 (Fran 6, Ara 6, Marina 1), bajaron de 26 el 20/12. Todavía arriba del tope de 12 y de 5 por persona.
@@ -33,5 +33,5 @@
 - ¿Cuál es la cuenta publicitaria de Meta de Lashup?
 - ¿Packaging: 3,5% sobre el precio o un monto fijo por pedido? (Logística recomienda monto fijo.)
 - ¿Cuál es el plazo de entrega de Maxymova?
-- ¿Con qué correo se despacha y la tienda tiene envío gratis configurado? (45 de 66 pedidos de diciembre no cobraron envío.)
+- Envío gratis: pedidos de más de $100.000 por Correo Argentino a sucursal (dato de Marina, 20/12). En diciembre, 11 de 17 pedidos de más de $100.000 no cobraron envío. ¿Los 34 pedidos de menos de $100.000 sin envío cobrado son retiros o delivery en Carlos Paz?
 - ¿En qué fechas libera Pago Nube los $380.352?
