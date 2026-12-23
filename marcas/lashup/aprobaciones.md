@@ -16,6 +16,18 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 - **Por qué:** el 24/12/2025 entraron 2 pedidos y el 31/12/2025 ninguno; el pico fue el 26/12/2025 con 9 pedidos (este año es sábado y se despacha).
 - **Opcional:** recordatorio a la comunidad de WhatsApp el 23/12 a la mañana, si la versión 2 no se mandó ahí (texto en el informe).
 - **Costo:** ninguno. **Borrador:** `reportes/logistica/2026-12-22.md`. **Cómo se revierte:** volver a la versión 2 o al horario anterior.
+- **Actualización 23/12 (logistica-envios):** si se publica hoy antes de las 18 h, va la versión 3 tal cual. Si se publica después de las 18 h o desde el 24/12, va la versión 3b (vale hasta el 1/1):
+  > FIESTAS: despachamos de lunes a sábado. Sin despachos el 25/12 y el 1/1. El 31/12 despachamos solo por la mañana, con lo pagado hasta las 18 h del 30/12. Si estás fuera de la provincia de Córdoba, lo más probable es que tu pedido llegue en enero.
+
+  Corta: "Sin despachos el 25/12 y el 1/1. El 31/12, solo por la mañana." Recordatorio de WhatsApp ajustado en `reportes/logistica/2026-12-23.md`.
+
+### 2026-12-23 · stock-reposicion · Adelantar solo el adhesivo Lomansa (8 u) a la semana del 28/12
+- **Qué:** pedirle a Tienda Sofía las 8 u de adhesivo Lomansa que ya están en el pedido del 4/1, pero la semana del 28/12. El resto del pedido sigue para el 4/1.
+- **Por qué (dato, Bases 23/12):** quedan 2 u (vendió 1 el 21/12 y 1 el 22/12; 11 u en 30 días, 25 u en 90). Se agota entre el 27 y el 30/12, no el ~9/1 como decía el parte del 22/12 (ese cálculo probablemente mezcló el Bálsamo Lomansa, que es otro producto).
+- **Costo:** ~$47.000 a costo de Tiendanube ($5.913 por unidad) más envío. Venta perdida si no se adelanta (estimación): $50.000–65.000. Es poco: también se puede aceptar el quiebre corto.
+- **Va contra:** tu decisión del 20/12 de no pedir en diciembre (la semana del 28/12 cae en diciembre). Por eso no lo doy por hecho.
+- **Además:** el hisopo de madera x100 (4 u, vende 16/mes) se agota ~30/12; hay reemplazo (hisopo punta doble, 76 u). Sumarlo a los insumos chicos del 4/1.
+- **Cómo se revierte:** no se pide nada hasta tu sí.
 
 ### 2026-12-22 · logistica-envios · Aviso de la tienda desde el sábado 2/1
 - **Qué:** "Despachamos de lunes a sábado, entre 24 y 48 hs hábiles. Delivery en el día en Carlos Paz y alrededores. Envíos a todo el país." Si Ara se toma vacaciones, van las fechas reales de despacho.
@@ -82,6 +94,7 @@ Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo cri
 - **Ojo:** el segmento 3 empuja marcas que hoy dejan 10–16% de margen. Recomiendo mandarlo solo si aprobás la suba de precios de arriba.
 - **Actualización 22/12 (retargeting-crm):** compraron 2 de las 51 (quedan 24 en el segmento 2 y 17 en el 3). Recomendación nueva: mandar los segmentos 1, 2, 4 y 5 en una versión más corta (borrador A, como escribís vos en Bases) y, si sale desde el 23/12, sin prometer llegada antes del 1/1 fuera de Córdoba. El segmento 3 no se saca por el margen (ese precio lo decidiste vos), pero se cambia: el aviso se fue apagando (14 de 171, después 2 de 142, después 0 de 66) y 8 de las 17 solo compraron cursos. Va el borrador B (seguimiento del curso, 8) y el C (aviso con reposición de lo que ya usan, 9).
 - **Nuevos, mismo ítem:** borrador D, agradecimiento a las 18 nuevas de diciembre (ninguna tiene mensaje ni ficha); borrador E, reposición de lifting/laminado del 4 al 9/1 para 16 clientas que compraron entre el 13/10 y el 24/11 (mediana de recompra: 51 días). A 6 de las 16 que usan Paso 2 Bella, recién cuando llegue la importación.
+- **Actualización 23/12 (retargeting-crm):** el 22/12 no compró ninguna más (siguen 2 de 51). A: sacar "pedilo hoy" y "para cerrar el año" (queda: "Hola [nombre]! ¿Cómo venís con [producto]? Si te falta reponer algo, avisame y te lo separo."). E baja a 15 (o 14, Ara lo confirma en Bases) porque una ya repuso, y no se ofrece el adhesivo Lomansa (quedan 2 u): a quien lo usa, el bálsamo Lomansa o esperar la reposición. B, C y D no cambian.
 - **Costo:** tiempo de Ara. **Borradores:** `reportes/crm/2026-12-20.md` y `reportes/crm/2026-12-22.md` (A a E).
 - **Cómo se revierte:** un mensaje enviado no se revierte; si no lo aprobás, no sale.
 
