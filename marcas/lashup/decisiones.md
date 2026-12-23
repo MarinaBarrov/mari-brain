@@ -2,6 +2,14 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-23 · Aviso de fiestas versión 3 aprobado
+- **Decisión:** reemplazar la versión 2 de la barra de la tienda por la versión 3, con el horario de corte del 24 y el 31/12 (texto en `reportes/logistica/2026-12-22.md`; versión 3b de respaldo en `reportes/logistica/2026-12-23.md`).
+- **Quién la tomó:** Marina, el 23/12 a la mañana.
+- **Motivo:** la versión 2 prometía llegada antes de Navidad fuera de Córdoba y eso ya no se cumple.
+- **Ejecución:** el gerente no tiene acceso a Tiendanube en esta sesión, así que la publicación la hace Marina (o Fran). Si se publica después de las 18 h del 23/12, va la 3b.
+- **Cómo se revierte:** volver a la versión 2.
+- **Resultado:** (pendiente: confirmar que quedó publicado)
+
 ## 2026-12-20 · Regla de compras de enero a marzo de 2027
 - **Decisión:** no se compra nada que no se haya vendido. Cada reposición sale de lo que ya rota, con cobertura de un mes como máximo, y se paga con lo que entra, sin crédito. El stock parado se convierte en plata con kits y combos desde enero.
 - **Motivo:** operar deja plata (margen de contribución estimado de ~37,6%), pero hay $8,38M a costo sin ventas en 90 días contra $340.480 en caja, y ese stock se financió con deuda cara: el crédito de Mercado Pago cuesta $253.719 de interés en menos de un mes. Además, la importación vía Madrid suma IVA español (21%) y el traslado, que no están en los costos de Bases.

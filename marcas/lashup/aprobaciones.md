@@ -6,21 +6,6 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-22 · logistica-envios · Aviso de fiestas versión 3 y horario de corte del 24 y el 31/12 (urgente: publicar el 23/12)
-- **Qué:** reemplazar en la barra de la tienda la versión 2 (dice que quien está fuera de Córdoba compre cuanto antes para recibir antes de Navidad, y eso ya no se cumple) por:
-  > FIESTAS: despachamos de lunes a sábado, también el 24 y el 31/12 (por la mañana, con lo pagado hasta las 18 h del día anterior). Sin despachos el 25/12 y el 1/1. Si estás fuera de Córdoba, lo que compres desde el 23/12 puede llegar recién en enero.
-
-  Versión corta para el celular: "Despachamos el 24 y el 31/12 por la mañana. Sin despachos el 25/12 y el 1/1."
-- **Horario de corte (cierra lo pendiente del delivery):** correo el 24 y el 31 a la mañana, con lo pagado hasta las 18 h del día anterior; lo pagado después sale el sábado 26/12 y el sábado 2/1. Delivery en Carlos Paz: lo pagado hasta las 11 h se entrega antes de las 15 h. La transferencia cuenta cuando se acredita. Los demás días, el corte de las 12 h propuesto el 20/12.
-- **Hipótesis sin confirmar:** que el correo de Carlos Paz atienda solo a la mañana el 24 y el 31 y reciba los sábados (Ara puede preguntarlo cuando despache).
-- **Por qué:** el 24/12/2025 entraron 2 pedidos y el 31/12/2025 ninguno; el pico fue el 26/12/2025 con 9 pedidos (este año es sábado y se despacha).
-- **Opcional:** recordatorio a la comunidad de WhatsApp el 23/12 a la mañana, si la versión 2 no se mandó ahí (texto en el informe).
-- **Costo:** ninguno. **Borrador:** `reportes/logistica/2026-12-22.md`. **Cómo se revierte:** volver a la versión 2 o al horario anterior.
-- **Actualización 23/12 (logistica-envios):** si se publica hoy antes de las 18 h, va la versión 3 tal cual. Si se publica después de las 18 h o desde el 24/12, va la versión 3b (vale hasta el 1/1):
-  > FIESTAS: despachamos de lunes a sábado. Sin despachos el 25/12 y el 1/1. El 31/12 despachamos solo por la mañana, con lo pagado hasta las 18 h del 30/12. Si estás fuera de la provincia de Córdoba, lo más probable es que tu pedido llegue en enero.
-
-  Corta: "Sin despachos el 25/12 y el 1/1. El 31/12, solo por la mañana." Recordatorio de WhatsApp ajustado en `reportes/logistica/2026-12-23.md`.
-
 ### 2026-12-23 · stock-reposicion · Adelantar solo el adhesivo Lomansa (8 u) a la semana del 28/12
 - **Qué:** pedirle a Tienda Sofía las 8 u de adhesivo Lomansa que ya están en el pedido del 4/1, pero la semana del 28/12. El resto del pedido sigue para el 4/1.
 - **Por qué (dato, Bases 23/12):** quedan 2 u (vendió 1 el 21/12 y 1 el 22/12; 11 u en 30 días, 25 u en 90). Se agota entre el 27 y el 30/12, no el ~9/1 como decía el parte del 22/12 (ese cálculo probablemente mezcló el Bálsamo Lomansa, que es otro producto).

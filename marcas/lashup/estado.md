@@ -19,14 +19,14 @@
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia no lee precios en la mayoría de las tiendas.
 - Tareas abiertas en Bases: 11 (Fran 5, Ara 5, Marina 1), dentro del tope, pero Ara y Fran están en el máximo y 7 están vencidas.
-- `aprobaciones.md` tiene 8 ítems del 20/12, 5 del 22/12 y 1 del 23/12 (lo urgente: aviso de fiestas; versión 3 si sale el 23/12 antes de las 18 h, si no la 3b). El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1), postergó los pedidos locales a enero, publicó el aviso de fiestas (versión 2) y dejó a propósito los precios cargados de Plenitude, Lashnol, Probenefit y Lashlock (11–21% de margen, salvo Probenefit).
+- `aprobaciones.md` tiene 8 ítems del 20/12, 5 del 22/12 y 1 del 23/12 (el aviso de fiestas versión 3 se aprobó el 23/12 y pasó a `decisiones.md`). El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1), postergó los pedidos locales a enero, publicó el aviso de fiestas (versión 2) y dejó a propósito los precios cargados de Plenitude, Lashnol, Probenefit y Lashlock (11–21% de margen, salvo Probenefit).
 
 ## Próximos pasos
 1. [x] Bajar las tareas abiertas a 12 como máximo (11 al 22/12).
 2. [ ] Que Fran corrija el pack_factor y los costos de importación. Sin eso, ningún margen es confiable.
 3. [ ] Llevar el piso de margen de Bases al 25% (en `aprobaciones.md`).
 4. [x] Precios de Plenitude, Lashnol, Probenefit y Lashlock: quedan los cargados, por decisión de Marina del 20/12.
-4b. [ ] Cambiar el aviso de fiestas a la versión 3 el 23/12 y subir los precios de Maxymova antes de que llegue la importación (en `aprobaciones.md`).
+4b. [ ] Publicar el aviso de fiestas versión 3 (aprobado por Marina el 23/12; lo publica ella o Fran porque el gerente no tiene acceso a Tiendanube) y subir los precios de Maxymova antes de que llegue la importación (en `aprobaciones.md`).
 5. [ ] Definir la pauta de enero (salir a buscar clientas nuevas) con un tope de CPA.
 6. [ ] Preparar la llegada de la importación de Bella en enero (pedido del 17/12, pagado). Falta el traslado de Madrid a Carlos Paz y que Ara esté disponible para recibirla y contarla.
 7. [ ] Pasar el gerente diario a esta carpeta y desactivar la tarea programada vieja.
