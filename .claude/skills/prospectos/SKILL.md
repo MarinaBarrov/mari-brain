@@ -1,12 +1,20 @@
 ---
 name: prospectos
 description: Lleva el seguimiento de prospectos y clientes de la agencia en prospectos.md. Arma la agenda del día, registra contactos y redacta mensajes en la voz de Marina. Usar cuando Marina pregunte a quién escribirle, cuente que habló con alguien o pida un mensaje para un prospecto.
-argument-hint: "[vacío | agregar ... | actualizar ... | mensaje ... | semana]"
+argument-hint: "[vacío | agregar ... | calificar ... | actualizar ... | mensaje ... | semana]"
 ---
 
 # Prospectos
 
 Trabajá siempre sobre `prospectos.md`, en la raíz de la agencia. Pedido: "$ARGUMENTS"
+
+## El recorrido de un prospecto
+1. Primer contacto
+2. Formulario corto de calificación: `formularios/calificacion-prospectos.md`
+3. Llamada de 20 minutos
+4. Si dice que sí: relevamiento completo y `/onboarding-marca`
+
+Si en `prospectos.md` no existen las etapas **Formulario corto enviado** (entre En conversación y Formulario enviado) y **Calificado**, agregalas. Renombrá "Formulario enviado" a **Relevamiento enviado**.
 
 ## Modos
 
@@ -15,6 +23,8 @@ Trabajá siempre sobre `prospectos.md`, en la raíz de la agencia. Pedido: "$ARG
 2. Mostrá como máximo 5 negocios, en este orden:
    - Próximo paso vencido o con fecha de hoy
    - En conversación sin contacto hace más de 3 días
+   - Calificados con prioridad alta sin llamada agendada
+   - Formulario corto enviado hace más de 3 días sin respuesta
    - Contactados sin respuesta hace más de 4 días, si recibieron menos de 2 seguimientos
    - Por contactar, si sobra lugar
 3. Para cada uno: qué hacer hoy en una línea y el borrador del mensaje.
@@ -24,8 +34,18 @@ Trabajá siempre sobre `prospectos.md`, en la raíz de la agencia. Pedido: "$ARG
 ### `agregar [negocio y lo que sepas]`
 Sumá una fila en Activos. Si falta el rubro o el origen, preguntá. No inventes datos.
 
+### `calificar [respuestas pegadas, link del Sheet o "nuevas"]`
+1. Leé las respuestas del formulario corto: pegadas en el mensaje o desde la planilla de Google Sheets cuyo link figura en `prospectos.md`. Con "nuevas", leé solo las filas que todavía no estén en `prospectos.md`.
+2. Para cada respuesta, asigná la prioridad según "Cómo leer las respuestas" de `formularios/calificacion-prospectos.md` y explicá el motivo en una línea.
+3. Creá o actualizá la fila del negocio: etapa **Calificado**, prioridad en Notas, y lo más útil de las preguntas 5, 11 y 12, resumido. No guardes teléfonos ni mails: quedan en la planilla.
+4. Según la prioridad:
+   - **Alta:** mensaje para coordinar la llamada hoy, con dos horarios concretos para elegir.
+   - **Media:** mensaje para ofrecer la llamada, sin apuro.
+   - **Para nutrir:** mensaje cordial que no ofrezca gestión, y anotá que es candidato para la mentoría o el contenido.
+5. Para las de prioridad alta, preparate la llamada: 3 preguntas a partir de lo que respondió y lo que convendría revisar antes, como su Instagram o su web. Si tiene tienda, ofrecé `/auditoria-ecommerce`.
+
 ### `actualizar [negocio y qué pasó]`
-Cambiá etapa, último contacto, próximo paso y fecha. Si pasa a **Formulario enviado**, ofrecé el formulario en blanco de `formularios/`. Si pasa a **Cliente**, ofrecé correr `/onboarding-marca` y movelo a la tabla de clientes. Si no avanza, pasalo a **Pausado** con una fecha para retomar, o a **Descartado** con el motivo.
+Cambiá etapa, último contacto, próximo paso y fecha. Si pasa a **Formulario corto enviado**, ofrecé el mensaje con el link de Tally. Si pasa a **Relevamiento enviado**, ofrecé el relevamiento en blanco de `formularios/`. Si pasa a **Cliente**, ofrecé correr `/onboarding-marca` y movelo a la tabla de clientes. Si no avanza, pasalo a **Pausado** con una fecha para retomar, o a **Descartado** con el motivo.
 
 Si de la conversación surge algo útil para todos los prospectos, sumalo a "Aprendizajes de prospección".
 

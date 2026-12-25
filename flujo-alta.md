@@ -5,6 +5,13 @@ Decidido por Marina el 25/12/2026.
 ## Criterio
 Un paso es obligatorio si, sin él, se puede perder plata o pautar a ciegas. El resto depende del tipo de cliente.
 
+## Antes de ser cliente
+1. Primer contacto, seguido con `/prospectos`
+2. Formulario corto de calificación, `formularios/calificacion-prospectos.md`, cargado en Tally
+3. `/prospectos calificar` para asignar la prioridad
+4. Llamada de 20 minutos con los de prioridad alta y media
+5. Si dice que sí: relevamiento completo, `formularios/relevamiento-nuevos-clientes.md`, y empieza el alta
+
 ## Pasos según el tipo de cliente
 
 | Paso | Tienda online | Servicio por WhatsApp |
