@@ -46,11 +46,13 @@ Seguí las reglas del `CLAUDE.md` de la agencia: cada dato con su fuente y su fe
 - Calculá si el objetivo es alcanzable con el presupuesto y la capacidad informados. Si no lo es, decilo.
 
 ## 6. Cierre
-1. Si la marca tiene tienda online, ofrecé correr `/auditoria-ecommerce`.
-2. Guardá en git: `git add marcas/[carpeta] && git commit -m "Alta de [marca]"`.
-3. Respondele a Marina en menos de 15 líneas:
-   - La marca en dos frases
+1. Definí el tipo de cliente, tienda online o servicio por WhatsApp, y anotalo en el `CLAUDE.md` de la marca.
+2. Según `flujo-alta.md`, listá los pasos que corresponden antes de la reunión de propuesta y ofrecé correrlos.
+3. Agregá a `estado.md` la condición para lanzar el primer anuncio, con lo que ya está y lo que falta.
+4. Guardá en git: `git add marcas/[carpeta] && git commit -m "Alta de [marca]"`.
+5. Respondele a Marina en menos de 15 líneas:
+   - La marca en dos frases y su tipo
    - Lo más urgente
    - Las 3 primeras acciones
-   - Qué falta pedirle al cliente, listo para copiar en un mensaje. Priorizá las preguntas vacías que bloquean la pauta: precios, costos, presupuesto y accesos
+   - Qué falta pedirle al cliente, listo para copiar en un mensaje. Como máximo 4 preguntas, empezando por las que bloquean la pauta: precios, costos, presupuesto y accesos. El resto queda para la reunión
    - Cómo abrirla: `cd marcas/[carpeta] && claude`

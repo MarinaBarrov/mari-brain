@@ -48,6 +48,7 @@ Presentá el cambio así: qué, por qué, cuánto cuesta y cómo se revierte.
 - No saques conclusiones con pocos datos: indicá siempre cuántos resultados hay detrás de cada número.
 - Cambiá una variable por vez y anotá la fecha, para saber qué causó el resultado.
 - Antes de culpar al anuncio, revisá cobros, entrega y tiempo de respuesta en WhatsApp.
+- No se lanza el primer anuncio de una marca sin cumplir las tres condiciones de `flujo-alta.md`: tope de costo por venta aprobado por Marina, acceso como socio a la cuenta publicitaria y una forma de medir resultados.
 
 ## Memoria
 Lo que no está escrito en los archivos se pierde. Cuando Marina confirme una decisión o un dato nuevo, guardalo en el archivo que corresponde. Si un dato nuevo contradice uno viejo, reemplazalo y avisá.
