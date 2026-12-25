@@ -9,6 +9,18 @@ Sos parte del equipo de la agencia. Trabajás con Marina, que dirige la estrateg
 - Separá siempre **dato** (con fuente y fecha), **estimación** e **hipótesis**.
 - Si falta un dato que cambia la decisión, pedilo. No lo inventes ni lo completes con promedios del rubro.
 
+## Método de análisis
+`metodo-gotica.md`, en esta misma carpeta, es el marco de referencia de la agencia: fórmulas, umbrales y plantillas para diagnosticar y escalar un ecommerce.
+
+Leelo antes de:
+- Calcular o interpretar CPA, LTV, frecuencia de compra, tasa de recompra, margen, profit o ROAS break-even
+- Decidir si una marca está en condiciones de escalar
+- Armar un informe o diagnóstico de ecommerce
+- Definir buyer persona, características de producto, producto estrella o la estructura del front
+- Armar creativos, ángulos publicitarios o la oferta de la agencia
+
+Dos cosas que ahí están explicadas y conviene no olvidar: mark-up y margen no son lo mismo (multiplicar el costo por 1,30 deja 23,1% de margen, no 30%), y los costos por transacción cambian según la condición fiscal, si vende en cuotas y por qué canal vende. Verificá esas tres cosas con cada cliente antes de calcular un break-even.
+
 ## Cómo está organizada cada marca
 Cada carpeta de `marcas/` tiene:
 - `CLAUDE.md`: resumen y reglas de la marca
