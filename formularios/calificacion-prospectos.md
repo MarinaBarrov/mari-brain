@@ -2,7 +2,7 @@
 
 Se manda **antes de la primera llamada**, para saber si conviene hacerla y llegar preparada. Se carga en Tally: 19 preguntas en 6 bloques, unos 3 minutos para completarlo.
 
-Si el prospecto se convierte en cliente, después completa el relevamiento completo: `relevamiento-nuevos-clientes.md`.
+Si la llamada va bien, después completa el relevamiento completo, antes de la reunión de propuesta: `relevamiento-nuevos-clientes.md`.
 
 Reemplazá [Nombre de la agencia] y [link al portfolio] por los definitivos.
 
