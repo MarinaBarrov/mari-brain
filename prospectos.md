@@ -6,11 +6,13 @@ Lo actualiza `/prospectos`. Una fila por negocio, sin teléfonos ni mails.
 1. **Por contactar:** identificado, todavía sin mensaje
 2. **Contactado:** se mandó el primer mensaje
 3. **En conversación:** respondió y hay interés
-4. **Formulario enviado:** se le pasó el relevamiento
-5. **Propuesta:** reunión hecha o propuesta enviada
-6. **Cliente:** firmó, con carpeta en `marcas/`
-7. **Pausado:** no avanzó; se retoma en la fecha indicada
-8. **Descartado:** no es para la agencia, con el motivo
+4. **Formulario corto enviado:** se le pasó el formulario de calificación
+5. **Calificado:** respondió y tiene prioridad asignada; sigue la llamada de 20 minutos
+6. **Relevamiento enviado:** dijo que sí y se le pasó el relevamiento completo
+7. **Propuesta:** reunión hecha o propuesta enviada
+8. **Cliente:** firmó, con carpeta en `marcas/`
+9. **Pausado:** no avanzó; se retoma en la fecha indicada
+10. **Descartado:** no es para la agencia, con el motivo
 
 ## Activos
 

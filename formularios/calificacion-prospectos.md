@@ -73,7 +73,7 @@ Mientras tanto, podés ver mi trabajo en [link al portfolio].
 Criterios ajustados el 25/12/2026, para no dejar afuera clientes como Club Vicla, que invierte unos $200.000 por mes. Revisarlos cuando haya más casos.
 
 - **Prioridad alta:** presupuesto de $200.000 o más, y arranque "Ya mismo" o "En el próximo mes". Escribir ese mismo día.
-- **Prioridad media:** presupuesto de $200.000 o más con arranque en 2 o 3 meses, o presupuesto menor a $200.000 con arranque inmediato y facturación mayor a $3.000.000. Ofrecer la llamada y evaluar si el número cierra con el fee.
+- **Prioridad media:** presupuesto de $200.000 o más con arranque en 2 o 3 meses, o presupuesto menor a $200.000 con facturación mayor a $3.000.000 y arranque inmediato, en el próximo mes o en 2 o 3 meses. Ofrecer la llamada y evaluar si el número cierra con el fee.
 - **Para nutrir:** presupuesto menor a $200.000 y facturación menor a $3.000.000, o "Estoy averiguando". Son candidatos para la mentoría grabada o para contenido, no para gestión.
 
 "Todavía no lo sé" en el presupuesto no define la prioridad: se decide en la llamada según la facturación y la urgencia.
