@@ -14,7 +14,7 @@ Leé `metodo-gotica.md` de la raíz de la agencia antes de calcular. Ahí están
 
 1. **Precio de venta final** al público, el que efectivamente cobra. No el sugerido: si redondea para arriba, el margen real es otro.
 2. **Costo de mercadería:** precio al proveedor más flete, nacionalización y todo costo directo del stock.
-3. **Condición fiscal:** monotributo o responsable inscripto. Cambia el break-even entero.
+3. **Condición fiscal:** monotributo o responsable inscripto. El monotributista no cobra IVA aparte ni lo puede descontar. Por eso el costo del producto se calcula con IVA incluido. El responsable inscripto calcula costo y precio sin IVA.
 4. **Si vende en cuotas** y en cuántas. Es el costo más pesado de la lista cuando aplica.
 5. **Por qué canal se vende** lo que estás analizando: web propia, MercadoLibre, local. Las comisiones no son las mismas.
 
@@ -37,6 +37,7 @@ Una tabla con: precio de venta, costo base, mark-up, margen, cada costo por tran
 Después:
 
 - **ROAS break-even**, el mínimo para no perder
+- Si es responsable inscripto, pasá las ventas a sin IVA antes de comparar el ROAS real con el break-even
 - **ROAS objetivo**, el doble del break-even
 - Si hay datos de pauta, el **ROAS real** al lado, y cuánto está ganando o perdiendo cada campaña
 

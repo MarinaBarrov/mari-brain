@@ -192,7 +192,7 @@ ROAS break-even = 1 / Margen antes de ads
 | Costo | Cuándo aplica | Rango estimado |
 |---|---|---|
 | Costo financiero (tarjeta) | Si se ofrecen cuotas | 3 cuotas: 9,18% · 6 cuotas: 17,55% |
-| IVA | Solo Responsable Inscripto | 10% – 15% |
+| IVA | No se resta como costo aparte: ver el aviso de condición fiscal | — |
 | Ingresos Brutos | Impuesto provincial | 3% – 5% |
 | Comisión MercadoPago | Por procesar pagos | 4% – 7% |
 | Comisión MercadoLibre | Solo ventas por ese canal | ~9,5% |
@@ -201,7 +201,7 @@ ROAS break-even = 1 / Margen antes de ads
 
 **Avisos que hay que chequear en cada cliente:**
 
-- Monotributo no paga IVA; Responsable Inscripto sí. Cambia todo el break-even.
+- El monotributista no cobra IVA aparte ni lo puede descontar. Por eso el costo del producto se calcula con IVA incluido. El responsable inscripto calcula costo y precio sin IVA.
 - Si no vende en cuotas, no corre el costo financiero (el más pesado de la lista).
 - La comisión de MercadoLibre solo corre en ventas por ML. Si el pricing la carga también en la web propia, el margen del canal propio es mayor al calculado, y conviene separar el precio por canal.
 - Si la marca redondea el precio para arriba sobre el sugerido, el margen real sube: hay que medirlo sobre el precio de venta efectivo, no sobre el sugerido.

@@ -19,7 +19,7 @@ Leelo antes de:
 - Definir buyer persona, características de producto, producto estrella o la estructura del front
 - Armar creativos, ángulos publicitarios o la oferta de la agencia
 
-Dos cosas que ahí están explicadas y conviene no olvidar: mark-up y margen no son lo mismo (multiplicar el costo por 1,30 deja 23,1% de margen, no 30%), y los costos por transacción cambian según la condición fiscal, si vende en cuotas y por qué canal vende. Verificá esas tres cosas con cada cliente antes de calcular un break-even.
+Dos cosas que ahí están explicadas y conviene no olvidar: mark-up y margen no son lo mismo (multiplicar el costo por 1,30 deja 23,1% de margen, no 30%), y los costos por transacción cambian según la condición fiscal, si vende en cuotas y por qué canal vende. Verificá esas tres cosas con cada cliente antes de calcular un break-even. El monotributista no cobra IVA aparte ni lo puede descontar. Por eso el costo del producto se calcula con IVA incluido. El responsable inscripto calcula costo y precio sin IVA.
 
 ## Cómo está organizada cada marca
 Cada carpeta de `marcas/` tiene:
