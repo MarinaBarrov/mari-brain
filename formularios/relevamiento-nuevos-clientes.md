@@ -1,6 +1,6 @@
 # Formulario de relevamiento · Nuevos clientes
 
-**[Nombre de la agencia]** · Relevamiento inicial
+**Marina Barrovecchio** · Relevamiento inicial
 
 | | |
 |:-|:-|
@@ -168,4 +168,4 @@ Cuando empecemos a trabajar te vamos a pedir acceso como socio a tus cuentas. **
 
 Gracias por tomarte el tiempo. Con tus respuestas preparamos el diagnóstico de tu marca y te escribimos para coordinar la reunión de presentación de la propuesta.
 
-**[Nombre de la agencia]** · [WhatsApp] · [Instagram] · [Mail]
+**Marina Barrovecchio** · [WhatsApp] · [Instagram] · [Mail]

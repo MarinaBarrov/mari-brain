@@ -4,11 +4,11 @@ Se manda **antes de la primera llamada**, para saber si conviene hacerla y llega
 
 Si la llamada va bien, después completa el relevamiento completo, antes de la reunión de propuesta: `relevamiento-nuevos-clientes.md`.
 
-Reemplazá [Nombre de la agencia] y [link al portfolio] por los definitivos.
+Falta reemplazar [link al portfolio] por el definitivo. El nombre "Marina Barrovecchio" es provisorio, hasta definir el de la agencia.
 
 ## Portada
 
-**Título:** Pauta publicitaria con [Nombre de la agencia]
+**Título:** Pauta publicitaria con Marina Barrovecchio
 
 **Texto de bienvenida:**
 
