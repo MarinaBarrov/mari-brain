@@ -6,12 +6,24 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
+### 2026-12-25 · logistica-envios · Corte de despacho de los sábados y variante del aviso del 2/1
+- **Qué:** sale lo pagado hasta las 18 h del día anterior; lo que entra el sábado sale el lunes. Si el sábado 26/12 el correo no recibe envíos, el aviso del 2/1 pasa a: "Despachamos de lunes a viernes, entre 24 y 48 hs hábiles. Los pedidos del fin de semana salen el lunes. Delivery en el día en Carlos Paz y alrededores. Envíos a todo el país."
+- **Opcional:** "Despachamos de lunes a sábado, entre 24 y 48 hs hábiles. Envío gratis a sucursal desde $100.000. Delivery en el día en Carlos Paz y alrededores." Hoy la tienda dice "Envío gratis" sin la condición (hipótesis: decir el monto sube el ticket). Antes, confirmar la regla en Tiendanube > Medios de envío.
+- **Por qué:** un solo corte para comunicar. El envío gratis desde $100.000 no come margen: 14 pedidos en 30 días, envío estimado entre 5,5% y 7,2% de esos pedidos.
+- **Costo:** ninguno. **Detalle:** `reportes/logistica/2026-12-25.md`. **Cómo se revierte:** volver a "24 y 48 hs hábiles" sin corte.
+
+### 2026-12-25 · stock-reposicion · Adelantar el Kit Charito (11 u) a la semana del 28/12
+- **Qué:** pedir a Charito las 11 u del pedido del 4/1 una semana antes. **Por qué (dato, Bases 25/12):** quedan 5 u, vendió 14 en 30 días (13 pedidos) y 31 en 90; se agota entre el 2 y el 9/1, lo más probable el ~4/1. Hueco estimado si no se adelanta: 1 a 3 kits ($19.000–93.000).
+- **Costo:** $243.100 ($22.100 c/u). No suma gasto: adelanta un pago que ya estaba en el pedido del 4/1, pero sale antes del crédito de Mercado Pago del 13/01. Margen 25,0% sin packaging.
+- **Va contra:** tu decisión del 20/12 de no pedir en diciembre. Mi recomendación: no adelantarlo y aceptar un quiebre corto; la caja del 13/01 pesa más que 1 a 3 kits.
+- **Cómo se revierte:** no se pide nada hasta tu sí.
+
 ### 2026-12-23 · stock-reposicion · Adelantar solo el adhesivo Lomansa (8 u) a la semana del 28/12
 - **Qué:** pedirle a Tienda Sofía las 8 u de adhesivo Lomansa que ya están en el pedido del 4/1, pero la semana del 28/12. El resto del pedido sigue para el 4/1.
 - **Por qué (dato, Bases 23/12):** quedan 2 u (vendió 1 el 21/12 y 1 el 22/12; 11 u en 30 días, 25 u en 90). Se agota entre el 27 y el 30/12, no el ~9/1 como decía el parte del 22/12 (ese cálculo probablemente mezcló el Bálsamo Lomansa, que es otro producto).
-- **Costo:** ~$47.000 a costo de Tiendanube ($5.913 por unidad) más envío. Venta perdida si no se adelanta (estimación): $50.000–65.000. Es poco: también se puede aceptar el quiebre corto.
+- **Costo:** ~$47.000 a costo de Tiendanube ($5.913 por unidad) más envío. **Corrección 25/12:** el último costo de factura es $7.700 (Tienda Sofía, 21/09), así que son ~$61.600 más envío (margen ~38%). Se agota el 29–31/12 (no hubo ventas el 23 ni el 24/12); si no se adelanta, se pierden ~2 u (~$33.000). Venta perdida si no se adelanta (estimación): $50.000–65.000. Es poco: también se puede aceptar el quiebre corto.
 - **Va contra:** tu decisión del 20/12 de no pedir en diciembre (la semana del 28/12 cae en diciembre). Por eso no lo doy por hecho.
-- **Además:** el hisopo de madera x100 (4 u, vende 16/mes) se agota ~30/12; hay reemplazo (hisopo punta doble, 76 u). Sumarlo a los insumos chicos del 4/1.
+- **Hisopo (corregido 25/12):** el x100 se agota el 1–5/1, pero el hisopo punta doble (76 u) cubre más de 4 meses entre los dos. Sacar el hisopo x100 del pedido del 4/1.
 - **Cómo se revierte:** no se pide nada hasta tu sí.
 
 ### 2026-12-22 · logistica-envios · Aviso de la tienda desde el sábado 2/1
@@ -22,6 +34,7 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 - **Qué (estimación, ~$0,79M sin fletes; ~$0,65M sin Lashnol ni DeceMars):** Charito, Kit Paso 1 y 2, 11 u ($243.100); Tienda Sofía $81.500 (Lomansa 8 u, vincha, tijera); The Lion Beauty $196.332 (Extreme, Keratina Melania, Royal Stick, Hidratante paso 3 y otros, 1 a 3 u cada uno); Plenitude, Oily Glue Balm 4 u ($39.004 en Bases, probable $55.720 con el descuento corregido); Neicha II, Sellador negro 4 u ($41.301); Lashnol 4 Paso 1 y 2 Paso 2 (~$81.000, costo de Tiendanube); DeceMars/pads $65.064 (precios de abril 2025, a confirmar); insumos chicos ~$45.700.
 - **Por qué:** sostiene ~$1,4M/mes de venta. El Kit Charito (6 u, vende 13/mes) se agota el 4–5/1 (antes se estimaba 6–7/1); Frozen pads el ~1/1; Lomansa el ~9/1; Oily el ~11/1. Respeta tu decisión de no pedir en diciembre.
 - **Ojo con la caja:** se paga con lo que entra y compite con el crédito de Mercado Pago del 13/01 (ver alerta del parte del 22/12). Si la caja no alcanza, priorizar Charito y Plenitude.
+- **25/12 (stock-reposicion):** Frozen pads se agota el 4–9/1 y Oily el ~14/1: el pedido llega a tiempo. Confirmá si el "Neicha II, Sellador negro 4 u" es el Real Sellador Negro (agotado, ~$80.000/mes, 8 pedidos); si no lo es, suman 4 u (~$43.900). Sacar el hisopo x100.
 - **Falta:** listas de precios vigentes (TLB puede venir ~8% más caro) y plazos de entrega de enero. Los textos para cada proveedor los arma compras el jueves 24/12 si lo aprobás.
 - **Cómo se revierte:** no se manda nada hasta tu sí.
 
@@ -45,7 +58,7 @@ El 21/12 se crearon publicaciones nuevas de Maxymova (y se despublicaron las vie
 ### 2026-12-22 · precios-margen · Otros precios bajo 25% que rotan
 | Producto | Actual | Propuesto | Margen |
 |---|---|---|---|
-| TLB 4D W/D 7, 9, 10 y 12 mm | $14.900 | $15.200 | 23,8% → 25,0% |
+| TLB 4D W/D 7, 9, 10 y 12 mm | $14.900 | $15.300 (25/12: igual que las de 8 y 11 mm; Lupita $18.000) | 23,8% → 25,4% |
 | Tinte Thuya | $17.800 | $18.100 | 24,1% → 25,0% |
 | Pads chanchito | $12.500 | $13.800 | 18,8% → 25% |
 | Pads anatómicos beauty pink | $18.500 | $20.200 | 19,6% → 25% (costo de Tiendanube, sin vínculo) |
@@ -80,7 +93,8 @@ Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo cri
 - **Actualización 22/12 (retargeting-crm):** compraron 2 de las 51 (quedan 24 en el segmento 2 y 17 en el 3). Recomendación nueva: mandar los segmentos 1, 2, 4 y 5 en una versión más corta (borrador A, como escribís vos en Bases) y, si sale desde el 23/12, sin prometer llegada antes del 1/1 fuera de Córdoba. El segmento 3 no se saca por el margen (ese precio lo decidiste vos), pero se cambia: el aviso se fue apagando (14 de 171, después 2 de 142, después 0 de 66) y 8 de las 17 solo compraron cursos. Va el borrador B (seguimiento del curso, 8) y el C (aviso con reposición de lo que ya usan, 9).
 - **Nuevos, mismo ítem:** borrador D, agradecimiento a las 18 nuevas de diciembre (ninguna tiene mensaje ni ficha); borrador E, reposición de lifting/laminado del 4 al 9/1 para 16 clientas que compraron entre el 13/10 y el 24/11 (mediana de recompra: 51 días). A 6 de las 16 que usan Paso 2 Bella, recién cuando llegue la importación.
 - **Actualización 23/12 (retargeting-crm):** el 22/12 no compró ninguna más (siguen 2 de 51). A: sacar "pedilo hoy" y "para cerrar el año" (queda: "Hola [nombre]! ¿Cómo venís con [producto]? Si te falta reponer algo, avisame y te lo separo."). E baja a 15 (o 14, Ara lo confirma en Bases) porque una ya repuso, y no se ofrece el adhesivo Lomansa (quedan 2 u): a quien lo usa, el bálsamo Lomansa o esperar la reposición. B, C y D no cambian.
-- **Costo:** tiempo de Ara. **Borradores:** `reportes/crm/2026-12-20.md` y `reportes/crm/2026-12-22.md` (A a E).
+- **Actualización 25/12 (retargeting-crm):** el 23 y el 24/12 no compró ninguna de las 51 (siguen 2). A, B, C y D pueden salir el sábado 26 o el lunes 28/12, sin fechas de llegada. D pasa a 19 (entró una nueva el 24/12). C no ofrece el Kit Lashnol (agotado): sí Paso 1 y Paso 2 sueltos, Oily y Full Btox. Quedan afuera las dos fichas marcadas "No contactar" y "Excluida de difusión". E sigue para el 4–9/1 con 15. Al D de afuera de Córdoba que compró del 19 al 24/12, mandarlo cuando le llegue el pedido.
+- **Costo:** tiempo de Ara. **Borradores:** `reportes/crm/2026-12-20.md`, `reportes/crm/2026-12-22.md` y `reportes/crm/2026-12-25.md` (A a E).
 - **Cómo se revierte:** un mensaje enviado no se revierte; si no lo aprobás, no sale.
 
 ### 2026-12-20 · gerente · Llevar el margen mínimo de Bases al 25%
@@ -98,7 +112,8 @@ Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo cri
 - **Qué falta:** las fechas, los cursos y los precios los definís vos; y el costo de cada curso para medir el aporte real.
 - **Cómo se revierte:** no se publica.
 
-### 2026-12-20 · stock-reposicion · Ocultar 159 variantes publicadas sin stock que nunca vendieron (eran 173)
+### 2026-12-20 · stock-reposicion · Ocultar 139 variantes publicadas sin stock que nunca vendieron (eran 173, después 159)
+- **25/12:** la lista correcta es de 139: contando la historia del producto, 68 variantes nuevas del 21/12 son de productos que sí venden y no se ocultan. Reemplaza la lista de 159.
 - **22/12:** con la reestructura del catálogo del 21/12 son 159 de 23 productos. Hay 48 variantes nuevas sin stock de productos que sí venden (Paso 2 Bella, After Lift, Growth Booster, Supreme): esas no se ocultan.
 - **Qué:** ocultarlas en Tiendanube (lo hace Ara dentro de su tarea "Limpiar la tienda"). **Por qué:** limpia la tienda; no mueve plata. **Lista:** se saca de Bases con la consulta del agente. **Cómo se revierte:** volver a publicarlas.
 
