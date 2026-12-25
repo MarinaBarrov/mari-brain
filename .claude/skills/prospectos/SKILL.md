@@ -12,7 +12,8 @@ Trabajá siempre sobre `prospectos.md`, en la raíz de la agencia. Pedido: "$ARG
 1. Primer contacto
 2. Formulario corto de calificación: `formularios/calificacion-prospectos.md`
 3. Llamada de 20 minutos
-4. Si dice que sí: relevamiento completo y `/onboarding-marca`
+4. Si la llamada va bien: relevamiento completo, onboarding y diagnósticos previos
+5. Reunión de propuesta con precio. Si acepta, pasa a Cliente
 
 Si en `prospectos.md` no existen las etapas **Formulario corto enviado** (entre En conversación y Formulario enviado) y **Calificado**, agregalas. Renombrá "Formulario enviado" a **Relevamiento enviado**.
 
@@ -45,7 +46,7 @@ Sumá una fila en Activos. Si falta el rubro o el origen, preguntá. No inventes
 5. Para las de prioridad alta, preparate la llamada: 3 preguntas a partir de lo que respondió y lo que convendría revisar antes, como su Instagram o su web. Si tiene tienda, ofrecé `/auditoria-ecommerce`.
 
 ### `actualizar [negocio y qué pasó]`
-Cambiá etapa, último contacto, próximo paso y fecha. Si pasa a **Formulario corto enviado**, ofrecé el mensaje con el link de Tally. Si pasa a **Relevamiento enviado**, ofrecé el relevamiento en blanco de `formularios/`. Si pasa a **Cliente**, ofrecé correr `/onboarding-marca` y movelo a la tabla de clientes. Si no avanza, pasalo a **Pausado** con una fecha para retomar, o a **Descartado** con el motivo.
+Cambiá etapa, último contacto, próximo paso y fecha. Si pasa a **Formulario corto enviado**, ofrecé el mensaje con el link de Tally. Si pasa a **Relevamiento enviado**, ofrecé el relevamiento en blanco de `formularios/`; cuando lo complete, ofrecé correr `/onboarding-marca` y los diagnósticos previos a la propuesta según `flujo-alta.md`. Si pasa a **Cliente**, movelo a la tabla de clientes y ofrecé los pasos de `flujo-alta.md` para después de la firma. Si no avanza, pasalo a **Pausado** con una fecha para retomar, o a **Descartado** con el motivo.
 
 Si de la conversación surge algo útil para todos los prospectos, sumalo a "Aprendizajes de prospección".
 

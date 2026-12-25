@@ -8,7 +8,7 @@ Lo actualiza `/prospectos`. Una fila por negocio, sin teléfonos ni mails.
 3. **En conversación:** respondió y hay interés
 4. **Formulario corto enviado:** se le pasó el formulario de calificación
 5. **Calificado:** respondió y tiene prioridad asignada; sigue la llamada de 20 minutos
-6. **Relevamiento enviado:** dijo que sí y se le pasó el relevamiento completo
+6. **Relevamiento enviado:** la llamada fue bien y se le pasó el relevamiento completo
 7. **Propuesta:** reunión hecha o propuesta enviada
 8. **Cliente:** firmó, con carpeta en `marcas/`
 9. **Pausado:** no avanzó; se retoma en la fecha indicada
