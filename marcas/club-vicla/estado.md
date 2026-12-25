@@ -33,3 +33,28 @@ Fuente: análisis de los informes `reporte_club_vicla.pdf` y "Informe de consult
 
 ## Contradicción a resolver
 Bruno estima 30 minutos de respuesta promedio y un máximo de 4 a 5 horas. El informe de diciembre muestra unas 26 horas en fin de semana.
+
+
+## Hallazgos de Meta (25/12/2026)
+Fuente: Meta Ads, cuenta "Vic Lamont" (ID 1039628735737115), lectura del 25/12/2026. Una sola campaña, "CAMPAÑA WHATSAPP", creada el 17/09/2026, con presupuesto de $3.500 por día.
+
+| Mes | Inversión | Conversaciones | Costo por conversación |
+|---|---|---|---|
+| Septiembre (desde el 17) | $49.933 | 177 | $282 |
+| Octubre | $105.884 | 174 | $609 |
+| Noviembre | $104.688 | 141 | $742 |
+| Diciembre (hasta el 13) | $42.963 | 43 | $999 |
+| **Total** | **$303.468** | **535** | **$567** |
+
+| Anuncio (total del período) | Inversión | Conversaciones | Costo |
+|---|---|---|---|
+| reel ig ugc - adulto | $270.021 | 505 | $535 |
+| Reel niños | $20.170 | 18 | $1.121 |
+| Reel ugc general 1 | $13.277 | 12 | $1.106 |
+
+- **Dato:** el costo por conversación subió 3,5 veces entre septiembre y diciembre.
+- **Dato:** sigue sin haber gasto después del 13/12, en línea con la pausa ya registrada el 16/12. El conjunto está pausado y la campaña figura activa.
+- **Dato:** el conjunto apunta a personas de 18 a 65 años, Villa Carlos Paz más 17 km, con Advantage+ activado.
+- **Dato:** Bruno informó $140.000 de inversión mensual (formulario del 25/11/2026) y Meta registra cerca de $105.000 en octubre y en noviembre. Falta aclarar la diferencia.
+- **Hipótesis:** el anuncio de adultos se desgastó. Concentró el 89% de la inversión total, con frecuencia acumulada de 3,6.
+- **Límite:** los otros dos anuncios empezaron el 27/10 y tienen pocos resultados (18 y 12). No alcanzan para descartarlos.
