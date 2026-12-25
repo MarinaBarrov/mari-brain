@@ -28,7 +28,8 @@ Revisá `integrations`: `last_sync_status` tiene que decir 'ok' y `last_sync_at`
 
 ## Margen neto de una variante
 1. **Costo:** `products.manual_cost` si es mayor que 0. Si no, el último `invoice_item` del producto: unit_price × (1 − discount_pct/100), pasado a pesos (ARS tal cual; USD y EUR con fx_today_usd / fx_today_eur si cost_mode = 'reposicion', o con el fx_rate de la factura). Si no hay nada, `stock_levels.cost`.
-   - **Ojo con `pack_factor`:** hay una tarea abierta porque en algunos casos multiplica cuando debería dividir. Si el margen sale raro, revisalo primero.
+   - **`pack_factor` (verificado en el código de Bases el 25/12):** es cuántas unidades de la tienda trae cada unidad de la factura. El costo por unidad de la tienda = costo de la factura **÷ pack_factor**, y la app de Bases ya lo calcula así en todos lados (precios, costo de lo vendido, cierre de mes, reposición). Cuando calcules con SQL, dividí siempre: nunca multipliques. El pack_factor también convierte cantidades (unidades de factura × pack_factor = unidades de la tienda). No hay valores menores que 1.
+   - **Excepciones conocidas:** Mascarillas comprimidas (pack_factor 100) y Barbijos (50) tienen la factura ya por unidad, así que dividir da un costo demasiado bajo (margen inflado). Su pack_factor debería ser 1 (cambio en Bases, pendiente del sí de Marina).
    - En las importaciones de Maxymova faltan flete y aduana en el costo: aclaralo cada vez.
 2. **Comisiones:** leelas de `org_settings` (no las supongas): transferencia, Mercado Pago, plataforma, pauta y packaging.
 3. **Margen %** = (precio × (1 − comisiones) − costo) / precio.
