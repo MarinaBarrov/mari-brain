@@ -6,7 +6,7 @@ La más nueva va arriba. Solo se anota lo que Marina confirmó.
 - **Decisión:** armar 6 kits Paso 1 + Paso 2 Lashnol (pomos 10 ml) con los pomos sueltos, no 8. Quedan sueltos 1 Paso 1 y 3 Paso 2.
 - **Motivo:** el kit estaba en 0 y vendió 7 en 30 días (~$159.000/mes de venta perdida); los sueltos casi no venden (1 Paso 1 en 30 días). 6 kits cubren ~3 semanas, hasta el pedido de enero.
 - **Quién la tomó:** Marina, el 25/12.
-- **Ejecución:** el gerente ajustó el stock en Tiendanube el 25/12 (kit 0 → 6, Paso 1 suelto 7 → 1, Paso 2 suelto 9 → 3). El armado físico queda como tarea de Ara.
+- **Ejecución:** el gerente ajustó el stock en Tiendanube el 25/12 (kit 0 → 6, Paso 1 suelto 7 → 1, Paso 2 suelto 9 → 3). No se arman antes: en Lashup los kits se arman en el momento del pedido (Marina, 25/12).
 - **Margen (estimación):** a $47.900, 28,6% sin packaging y 25,1% con packaging, con el costo de los pomos de la factura de Plenitude del 26/11.
 - **Cómo se revierte:** volver el stock a kit 0, Paso 1 7 y Paso 2 9.
 - **Cómo sabremos si funcionó:** kits vendidos hasta el 15/01.
