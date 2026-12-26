@@ -2,6 +2,12 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-26 · Recordatorio del corte de fin de año a la comunidad
+- **Decisión:** el martes 29/12 a la mañana sale un mensaje a los 4 grupos de la comunidad de WhatsApp: el 31/12 se despacha solo a la mañana lo pagado hasta las 18 h del 30/12 (delivery en Carlos Paz, pagado hasta las 11 h); el 1/1 no se despacha; el 2/1 se vuelve a despachar. Variante A o B según si el correo recibe los sábados. Texto en `reportes/logistica/2026-12-26.md`, sección 4.2.
+- **Quién la tomó:** Marina, el 26/12. **Ejecución:** Ara, dentro de su tarea de despacho (estaba en el tope de 5 tareas).
+- **Cómo se revierte:** un mensaje enviado no se revierte.
+- **Cómo sabremos si funcionó:** pedidos pagados el 29 y el 30/12 antes de las 18 h.
+
 ## 2026-12-26 · Los envíos de la tarea de reactivación quedan autorizados
 - **Decisión:** los WhatsApp que manda la tarea programada de reactivación y que quedan registrados en el CRM se toman como autorizados por Marina. El gerente no los marca como alerta: los informa y mide sus resultados.
 - **Quién la tomó:** Marina, el 26/12.

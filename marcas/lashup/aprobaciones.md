@@ -6,11 +6,6 @@ Lo aprobado o rechazado se mueve a `decisiones.md` y se borra de acá.
 
 ## Pendientes
 
-### 2026-12-26 · logistica-envios · Corte de fin de año: recordatorio a la comunidad de WhatsApp (martes 29/12) y barra de la tienda
-- **Qué:** un mensaje a los 4 grupos de la comunidad el martes 29/12 a la mañana: el 31/12 se despacha solo a la mañana lo pagado hasta las 18 h del 30/12 (delivery en Carlos Paz para lo pagado hasta las 11 h); el 1/1 no se despacha; el sábado 2/1 se vuelve a despachar. Dos variantes según si el correo recibe los sábados (Ara lo pregunta hoy). Si en la tienda sigue la versión 3 del aviso de fiestas, pasarla a la 3b (no se sabe cuál está publicada).
-- **Por qué:** el 29 da un día de margen para comprar antes del corte del 30 a las 18 h, sin prometer fechas de llegada.
-- **Costo:** ninguno. **Textos:** `reportes/logistica/2026-12-26.md`, secciones 3 y 4. **Cómo se revierte:** un mensaje a la comunidad no se revierte; la barra vuelve al texto anterior.
-
 ### 2026-12-25 · logistica-envios · Corte de despacho de los sábados y variante del aviso del 2/1
 - **Qué:** sale lo pagado hasta las 18 h del día anterior; lo que entra el sábado sale el lunes. Si el sábado 26/12 el correo no recibe envíos, el aviso del 2/1 pasa a: "Despachamos de lunes a viernes, entre 24 y 48 hs hábiles. Los pedidos del fin de semana salen el lunes. Delivery en el día en Carlos Paz y alrededores. Envíos a todo el país."
 - **Opcional:** "Despachamos de lunes a sábado, entre 24 y 48 hs hábiles. Envío gratis a sucursal desde $100.000. Delivery en el día en Carlos Paz y alrededores." Hoy la tienda dice "Envío gratis" sin la condición (hipótesis: decir el monto sube el ticket). Antes, confirmar la regla en Tiendanube > Medios de envío.
