@@ -2,6 +2,19 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-25 · Kits Lashnol: se arman 6 y se ajusta el stock de la tienda
+- **Decisión:** armar 6 kits Paso 1 + Paso 2 Lashnol (pomos 10 ml) con los pomos sueltos, no 8. Quedan sueltos 1 Paso 1 y 3 Paso 2.
+- **Motivo:** el kit estaba en 0 y vendió 7 en 30 días (~$159.000/mes de venta perdida); los sueltos casi no venden (1 Paso 1 en 30 días). 6 kits cubren ~3 semanas, hasta el pedido de enero.
+- **Quién la tomó:** Marina, el 25/12.
+- **Ejecución:** el gerente ajustó el stock en Tiendanube el 25/12 (kit 0 → 6, Paso 1 suelto 7 → 1, Paso 2 suelto 9 → 3). El armado físico queda como tarea de Ara.
+- **Margen (estimación):** a $47.900, 28,6% sin packaging y 25,1% con packaging, con el costo de los pomos de la factura de Plenitude del 26/11.
+- **Cómo se revierte:** volver el stock a kit 0, Paso 1 7 y Paso 2 9.
+- **Cómo sabremos si funcionó:** kits vendidos hasta el 15/01.
+
+## 2026-12-25 · Cajas x10 de Paso 1 BELLA armadas
+- **Decisión:** armar 5 cajas por línea, no 8. Lo hizo Marina el 25/12, con conteo de las sueltas.
+- **Resultado:** Etanolamina 6 cajas y 204 sueltas; TGA 5 cajas y 127 sueltas (la caja que faltaba es la del pedido 2531).
+
 ## 2026-12-23 · Aviso de fiestas versión 3 aprobado
 - **Decisión:** reemplazar la versión 2 de la barra de la tienda por la versión 3, con el horario de corte del 24 y el 31/12 (texto en `reportes/logistica/2026-12-22.md`; versión 3b de respaldo en `reportes/logistica/2026-12-23.md`).
 - **Quién la tomó:** Marina, el 23/12 a la mañana.
