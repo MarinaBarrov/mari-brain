@@ -2,6 +2,14 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-25 · Adhesivos Neicha Elite cargados en la tienda
+- **Decisión:** cargar en Tiendanube el stock contado por Marina: Elite (+) 2g 4, Elite (+) 5g 5 y Elite 3g 5 (en la publicación "Adhesivo Elite", a $29.300).
+- **Motivo:** la factura de Neicha del 27/10 trajo 15 unidades que nunca se cargaron; la tienda las mostraba agotadas.
+- **Quién la tomó:** Marina, el 25/12. **Ejecución:** el gerente, el 25/12.
+- **Cómo se revierte:** volver las tres variantes a 0.
+- **Cómo sabremos si funcionó:** ventas de Elite hasta fin de enero (no se vendía ninguno desde el 02/10).
+- **Aprendizaje:** al recibir una compra hay que cargar el stock en la tienda el mismo día. Falta 1 Elite (+) 2g de esa factura.
+
 ## 2026-12-25 · Kits Lashnol: se arman 6 y se ajusta el stock de la tienda
 - **Decisión:** armar 6 kits Paso 1 + Paso 2 Lashnol (pomos 10 ml) con los pomos sueltos, no 8. Quedan sueltos 1 Paso 1 y 3 Paso 2.
 - **Motivo:** el kit estaba en 0 y vendió 7 en 30 días (~$159.000/mes de venta perdida); los sueltos casi no venden (1 Paso 1 en 30 días). 6 kits cubren ~3 semanas, hasta el pedido de enero.
