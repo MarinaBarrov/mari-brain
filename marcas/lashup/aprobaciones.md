@@ -118,11 +118,6 @@ Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo cri
 - **Qué falta:** las fechas, los cursos y los precios los definís vos; y el costo de cada curso para medir el aporte real.
 - **Cómo se revierte:** no se publica.
 
-### 2026-12-20 · stock-reposicion · Ocultar 139 variantes publicadas sin stock que nunca vendieron (eran 173, después 159)
-- **25/12:** la lista correcta es de 139: contando la historia del producto, 68 variantes nuevas del 21/12 son de productos que sí venden y no se ocultan. Reemplaza la lista de 159.
-- **22/12:** con la reestructura del catálogo del 21/12 son 159 de 23 productos. Hay 48 variantes nuevas sin stock de productos que sí venden (Paso 2 Bella, After Lift, Growth Booster, Supreme): esas no se ocultan.
-- **Qué:** ocultarlas en Tiendanube (lo hace Ara dentro de su tarea "Limpiar la tienda"). **Por qué:** limpia la tienda; no mueve plata. **Lista:** se saca de Bases con la consulta del agente. **Cómo se revierte:** volver a publicarlas.
-
 ### 2026-12-20 · stock-reposicion · Plan para el stock inmovilizado (sin descuentos en diciembre)
 - **Dato nuevo:** $8,38M a costo en 248 variantes (antes se decía $8,1M), y está subestimado porque 61 no tienen costo. Pero $1,68M son 12 kits ocultos que quizás no están armados, $0,85M se compró hace menos de 30 días y $0,38M son filas que ya no existen en la tienda.
 - **22/12:** sin ventas en 90 días quedan ~$7,46M a costo sin contar SHEIN (piso: 43 productos sin costo). La baja probablemente viene de la reestructura del 21/12 (no verificado). Kits Lashnol: alcanzan para 7 como máximo, recomiendo 6; el kit está en 0 y vendió 7 en 30 días.

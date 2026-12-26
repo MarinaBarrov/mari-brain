@@ -2,6 +2,13 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-26 · Limpieza de la tienda: 129 variantes ocultas
+- **Decisión:** ejecutar la tarea "Limpiar la tienda". Lo hizo el gerente en Tiendanube el 26/12: 129 variantes publicadas sin stock y sin ventas nunca quedaron ocultas (Masscaku 58, Russian Elite 43, extensiones The Lion Beauty 13, adhesivos Neicha Easy/Master+/Vibe 6, DeceMars 3, parches de silicona 2, guantes de nitrilo 1). Se despublicaron 3 kits viejos sin stock ni ventas ("KIT advance para lamimakers" y los dos "KIT starter pack pro"). Se corrigió la marca del Bálsamo AWA (de Lomansa a The Lion Beauty) y el color "CAPUCCHINO" de Tinta Líquida pasó a "CAPPUCCINO".
+- **Criterio:** stock 0 en Bases y en la tienda (verificado en vivo antes de ocultar), sin ventas contando la historia del producto. Quedaron afuera los digitales y todo Maxymova que llega con la importación. Eran 139; 7 eran digitales y 3 de Maxymova.
+- **Quién la tomó:** Marina, el 26/12.
+- **Cómo se revierte:** volver a poner visibles las variantes de `reportes/stock/2026-12-26_ocultar.json` y republicar los 3 kits.
+- **Pendiente (Ara, desde el admin):** sacar los agotados de la home y corregir "espezante" (no está en el menú principal). El tema Recife no se edita desde acá.
+
 ## 2026-12-26 · Recordatorio del corte de fin de año a la comunidad
 - **Decisión:** el martes 29/12 a la mañana sale un mensaje a los 4 grupos de la comunidad de WhatsApp: el 31/12 se despacha solo a la mañana lo pagado hasta las 18 h del 30/12 (delivery en Carlos Paz, pagado hasta las 11 h); el 1/1 no se despacha; el 2/1 se vuelve a despachar. Variante A o B según si el correo recibe los sábados. Texto en `reportes/logistica/2026-12-26.md`, sección 4.2.
 - **Quién la tomó:** Marina, el 26/12. **Ejecución:** Ara, dentro de su tarea de despacho (estaba en el tope de 5 tareas).

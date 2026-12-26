@@ -1,0 +1,1052 @@
+{
+ "generado": "2026-12-26, Bases (solo SELECT), ventas hasta 25/12",
+ "criterio": "Variante publicada, fila en stock_levels con qty<=0, sin ventas nunca (ni la variante, ni su grupo producto+pack_factor de Bases, ni su producto de Bases). Excluye cursos/manuales/webinars/workshops/masterclass y todo Maxymova (3 variantes). De 132 candidatas quedan 129. Las 7 restantes de la lista de 139 del 25/12 no tienen fila en stock_levels (digitales).",
+ "variantes": [
+  {
+   "product_id": 348382142,
+   "product_name": "Adhesivo Easy SM Neicha",
+   "variant_id": 1537277903,
+   "variant_values": "2g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 348382142,
+   "product_name": "Adhesivo Easy SM Neicha",
+   "variant_id": 1537277905,
+   "variant_values": "5g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 348381373,
+   "product_name": "Adhesivo Master+ Neicha",
+   "variant_id": 1537275429,
+   "variant_values": "2g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 348381373,
+   "product_name": "Adhesivo Master+ Neicha",
+   "variant_id": 1537275430,
+   "variant_values": "3g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 348383102,
+   "product_name": "Adhesivo Vibe SM Neicha",
+   "variant_id": 1537280883,
+   "variant_values": "2g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 348383102,
+   "product_name": "Adhesivo Vibe SM Neicha",
+   "variant_id": 1537280886,
+   "variant_values": "5g",
+   "brand": "Neicha"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303909,
+   "variant_values": "4D W / D / 14mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303916,
+   "variant_values": "Clásica 0,07 / C / 10mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303917,
+   "variant_values": "Clásica 0,07 / C / 11mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303919,
+   "variant_values": "Clásica 0,07 / C / 12mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303920,
+   "variant_values": "Clásica 0,07 / C / 7mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303922,
+   "variant_values": "Clásica 0,07 / C / 8mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303923,
+   "variant_values": "Clásica 0,07 / C / 9mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303938,
+   "variant_values": "Clásica 0,15 / C / 10mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303940,
+   "variant_values": "Clásica 0,15 / C / 11mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303952,
+   "variant_values": "Clásica 0,15 / C / 12mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303953,
+   "variant_values": "Clásica 0,15 / C / 7mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303955,
+   "variant_values": "Clásica 0,15 / C / 8mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988929,
+   "product_name": "Extensiones de pestañas The Lion Beauty",
+   "variant_id": 1648303957,
+   "variant_values": "Clásica 0,15 / C / 9mm",
+   "brand": "The Lion Beauty"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302873,
+   "variant_values": "3D U / D / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302876,
+   "variant_values": "3D U / D / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302879,
+   "variant_values": "3D U / D / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302882,
+   "variant_values": "3D U / D / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302885,
+   "variant_values": "3D U / D / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302888,
+   "variant_values": "3D U / D / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302892,
+   "variant_values": "3D U / D / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302899,
+   "variant_values": "3D U / D / Mix (8-15mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302903,
+   "variant_values": "3D U / M / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302906,
+   "variant_values": "3D U / M / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302909,
+   "variant_values": "3D U / M / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302913,
+   "variant_values": "3D U / M / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302916,
+   "variant_values": "3D U / M / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302920,
+   "variant_values": "3D U / M / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302924,
+   "variant_values": "3D U / M / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302927,
+   "variant_values": "3D U / M / Mix (8-13mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302930,
+   "variant_values": "3D U / M / Mix (8-15mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302944,
+   "variant_values": "3D W / D / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302948,
+   "variant_values": "3D W / D / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302958,
+   "variant_values": "3D W / D / Mix (8-13mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302961,
+   "variant_values": "3D W / D / Mix (8-15mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302965,
+   "variant_values": "3D W / M / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302968,
+   "variant_values": "3D W / M / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302971,
+   "variant_values": "3D W / M / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302974,
+   "variant_values": "3D W / M / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302978,
+   "variant_values": "3D W / M / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302982,
+   "variant_values": "3D W / M / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302985,
+   "variant_values": "3D W / M / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302992,
+   "variant_values": "3D W / M / Mix (8-15mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302996,
+   "variant_values": "4D U / D / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648302998,
+   "variant_values": "4D U / D / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303000,
+   "variant_values": "4D U / D / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303002,
+   "variant_values": "4D U / D / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303004,
+   "variant_values": "4D U / D / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303006,
+   "variant_values": "4D U / D / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303008,
+   "variant_values": "4D U / D / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303014,
+   "variant_values": "4D U / M / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303016,
+   "variant_values": "4D U / M / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303018,
+   "variant_values": "4D U / M / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303020,
+   "variant_values": "4D U / M / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303023,
+   "variant_values": "4D U / M / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303025,
+   "variant_values": "4D U / M / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303028,
+   "variant_values": "4D U / M / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303030,
+   "variant_values": "4D U / M / Mix (8-15mm)",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303032,
+   "variant_values": "4D W / D / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303034,
+   "variant_values": "4D W / D / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303037,
+   "variant_values": "4D W / D / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303039,
+   "variant_values": "4D W / D / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303042,
+   "variant_values": "4D W / D / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303044,
+   "variant_values": "4D W / D / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303046,
+   "variant_values": "4D W / D / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303050,
+   "variant_values": "4D W / M / 10mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303055,
+   "variant_values": "4D W / M / 11mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303058,
+   "variant_values": "4D W / M / 12mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303060,
+   "variant_values": "4D W / M / 6mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303063,
+   "variant_values": "4D W / M / 7mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303067,
+   "variant_values": "4D W / M / 8mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988499,
+   "product_name": "Extensiones Masscaku tecnológicas",
+   "variant_id": 1648303072,
+   "variant_values": "4D W / M / 9mm",
+   "brand": "Masscaku"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302877,
+   "variant_values": "2D UU / C / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302881,
+   "variant_values": "2D UU / C / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302884,
+   "variant_values": "2D UU / C / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302887,
+   "variant_values": "2D UU / C / 7mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302890,
+   "variant_values": "2D UU / C / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302893,
+   "variant_values": "2D UU / C / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302921,
+   "variant_values": "2D UU / D / Mix (8-14mm)",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302929,
+   "variant_values": "3D U / D / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302932,
+   "variant_values": "3D U / D / 6mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302950,
+   "variant_values": "3D UU / C / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302954,
+   "variant_values": "3D UU / C / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302957,
+   "variant_values": "3D UU / C / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302960,
+   "variant_values": "3D UU / C / 7mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302964,
+   "variant_values": "3D UU / C / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302967,
+   "variant_values": "3D UU / C / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302973,
+   "variant_values": "3D UU / D / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302976,
+   "variant_values": "3D UU / D / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302980,
+   "variant_values": "3D UU / D / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302983,
+   "variant_values": "3D UU / D / 7mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302986,
+   "variant_values": "3D UU / D / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302990,
+   "variant_values": "3D UU / D / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648302993,
+   "variant_values": "3D UU / D / Mix (8-14mm)",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303026,
+   "variant_values": "3D W / LU / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303027,
+   "variant_values": "3D W / LU / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303029,
+   "variant_values": "3D W / LU / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303031,
+   "variant_values": "3D W / LU / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303033,
+   "variant_values": "3D W / LU / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303045,
+   "variant_values": "4D U / D / 6mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303057,
+   "variant_values": "4D U / D / Mix (8-14mm)",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303083,
+   "variant_values": "5D U / D / 6mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303101,
+   "variant_values": "YY 0,05 / C / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303102,
+   "variant_values": "YY 0,05 / C / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303104,
+   "variant_values": "YY 0,05 / C / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303105,
+   "variant_values": "YY 0,05 / C / 13mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303106,
+   "variant_values": "YY 0,05 / C / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303108,
+   "variant_values": "YY 0,05 / C / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303110,
+   "variant_values": "YY 0,05 / C / Mix (8-14mm)",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303120,
+   "variant_values": "YY 0,07 / C / 10mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303122,
+   "variant_values": "YY 0,07 / C / 11mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303126,
+   "variant_values": "YY 0,07 / C / 12mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303127,
+   "variant_values": "YY 0,07 / C / 13mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303128,
+   "variant_values": "YY 0,07 / C / 8mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988502,
+   "product_name": "Extensiones Russian Elite",
+   "variant_id": 1648303129,
+   "variant_values": "YY 0,07 / C / 9mm",
+   "brand": "Latin Look"
+  },
+  {
+   "product_id": 383988500,
+   "product_name": "Extensiones tecnológicas DeceMars",
+   "variant_id": 1648302933,
+   "variant_values": "4D W / C / 13mm",
+   "brand": "DeceMars"
+  },
+  {
+   "product_id": 383988500,
+   "product_name": "Extensiones tecnológicas DeceMars",
+   "variant_id": 1648302937,
+   "variant_values": "4D W / C / 6mm",
+   "brand": "DeceMars"
+  },
+  {
+   "product_id": 383988500,
+   "product_name": "Extensiones tecnológicas DeceMars",
+   "variant_id": 1648302940,
+   "variant_values": "4D W / C / 7mm",
+   "brand": "DeceMars"
+  },
+  {
+   "product_id": 384994822,
+   "product_name": "Guantes de Nitrilo",
+   "variant_id": 1651545413,
+   "variant_values": "Caja x100 · talle S",
+   "brand": ""
+  },
+  {
+   "product_id": 252198604,
+   "product_name": "KIT advance para lamimakers",
+   "variant_id": 1113990582,
+   "variant_values": "",
+   "brand": ""
+  },
+  {
+   "product_id": 251961916,
+   "product_name": "KIT starter pack pro descartables",
+   "variant_id": 1112851382,
+   "variant_values": "",
+   "brand": ""
+  },
+  {
+   "product_id": 252198398,
+   "product_name": "KIT starter pack pro para lashistas",
+   "variant_id": 1113989943,
+   "variant_values": "",
+   "brand": ""
+  },
+  {
+   "product_id": 242646834,
+   "product_name": "Parches de silicona reutilizables",
+   "variant_id": 1083042125,
+   "variant_values": "Negro",
+   "brand": ""
+  },
+  {
+   "product_id": 242646834,
+   "product_name": "Parches de silicona reutilizables",
+   "variant_id": 1083042126,
+   "variant_values": "Rosa",
+   "brand": ""
+  }
+ ],
+ "productos_sin_ninguna_venta_nota": "Productos de Tiendanube con al menos una variante publicada cuyas variantes nunca vendieron, ni por historia del producto de Bases. Mismas exclusiones. Muchos TIENEN stock (stock_total): no son para ocultar, son inmovilizado.",
+ "productos_sin_ninguna_venta": [
+  {
+   "product_id": 348383102,
+   "product_name": "Adhesivo Vibe SM Neicha",
+   "stock_total": 2
+  },
+  {
+   "product_id": 370819614,
+   "product_name": "Black Keratin The Lion Beauty 15ml",
+   "stock_total": 5
+  },
+  {
+   "product_id": 389590869,
+   "product_name": "Cinta gel silicona pestañas 2 rollos",
+   "stock_total": 3
+  },
+  {
+   "product_id": 384995599,
+   "product_name": "Dúo de Pinzas The Lion Beauty",
+   "stock_total": 4
+  },
+  {
+   "product_id": 389590915,
+   "product_name": "Gotero vidrio mini 1ml rosa",
+   "stock_total": 49
+  },
+  {
+   "product_id": 389590928,
+   "product_name": "Hisopos caja 200 piezas rosa",
+   "stock_total": 1
+  },
+  {
+   "product_id": 252198604,
+   "product_name": "KIT advance para lamimakers",
+   "stock_total": 0
+  },
+  {
+   "product_id": 384995613,
+   "product_name": "Kit Contenido para Redes",
+   "stock_total": 1
+  },
+  {
+   "product_id": 383687159,
+   "product_name": "Kit laminado de cejas One Step + Gel fijador LASHNOL",
+   "stock_total": 15
+  },
+  {
+   "product_id": 389574439,
+   "product_name": "Kit Lashlock + Probenefit 1.5",
+   "stock_total": 25
+  },
+  {
+   "product_id": 251961916,
+   "product_name": "KIT starter pack pro descartables",
+   "stock_total": 0
+  },
+  {
+   "product_id": 252198398,
+   "product_name": "KIT starter pack pro para lashistas",
+   "stock_total": 0
+  },
+  {
+   "product_id": 384995590,
+   "product_name": "Kit Volumen Ruso Neicha",
+   "stock_total": 2
+  },
+  {
+   "product_id": 311283347,
+   "product_name": "Neicha Tratamiento Ample Lash Essence x 5 ml",
+   "stock_total": 2
+  },
+  {
+   "product_id": 389590930,
+   "product_name": "Paleta colores mármol anillo rosa",
+   "stock_total": 2
+  },
+  {
+   "product_id": 389590887,
+   "product_name": "Paleta maquillaje acero inoxidable plateada",
+   "stock_total": 1
+  },
+  {
+   "product_id": 389590933,
+   "product_name": "Paleta mezcla colores borde anillo blanca",
+   "stock_total": 2
+  },
+  {
+   "product_id": 389590873,
+   "product_name": "Paleta portátil mezcla pequeña",
+   "stock_total": 3
+  },
+  {
+   "product_id": 389590911,
+   "product_name": "Parches de silicona animado",
+   "stock_total": 6
+  },
+  {
+   "product_id": 383687175,
+   "product_name": "Paso 2 LASHNOL — 10 ml",
+   "stock_total": 3
+  },
+  {
+   "product_id": 316626134,
+   "product_name": "Pinza 45° 5Mm Halcon TLB N° 34",
+   "stock_total": 3
+  },
+  {
+   "product_id": 348359857,
+   "product_name": "Porta adhesivo de silicona",
+   "stock_total": 5
+  },
+  {
+   "product_id": 384994753,
+   "product_name": "Puluk Luxuriant Sellador x 10 ml",
+   "stock_total": 3
+  },
+  {
+   "product_id": 389590940,
+   "product_name": "Rollos cinta de silicona negra",
+   "stock_total": 12
+  },
+  {
+   "product_id": 389590881,
+   "product_name": "Sacapuntas lápiz cejas",
+   "stock_total": 4
+  },
+  {
+   "product_id": 386717639,
+   "product_name": "Tinte gel castaño medio The Lion Beauty 15g",
+   "stock_total": 10
+  },
+  {
+   "product_id": 328674750,
+   "product_name": "Ventilador Portátil de Cuello",
+   "stock_total": 2
+  },
+  {
+   "product_id": 348378555,
+   "product_name": "Vincha regla para visagismo de cejas",
+   "stock_total": 10
+  }
+ ]
+}
