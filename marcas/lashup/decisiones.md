@@ -2,6 +2,17 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-26 · Mensajes de WhatsApp A a D salen hoy
+- **Decisión:** salen hoy, sábado 26/12, los borradores A (33 frecuentes dormidas), B (8 que hicieron un curso), C (9 con el aviso pendiente; versión del 26/12: Oily Glue Balm, Full Btox y bálsamos Lashnol, sin Paso 1 ni Paso 2 Lashnol sueltos ni Kit Charito) y D (19 nuevas de diciembre; a las de afuera de Córdoba que compraron del 19 al 24/12, cuando les llegue el pedido). Sin cupones ni fechas de llegada. E sigue pendiente para el 4–9/1.
+- **Quién la tomó:** Marina, el 26/12. **Ejecución:** los envía Ara (tarea en Bases). Textos en `reportes/crm/2026-12-26.md` (A, B y D iguales a los del 25/12).
+- **Cómo se revierte:** un mensaje enviado no se revierte.
+- **Cómo sabremos si funcionó:** compras de esas 69 clientas hasta el 9/1 (hoy compraron 2 de las 51 originales).
+
+## 2026-12-25 · Aviso de Lashnol, Plenitude y Charito Ferrari a 40 clientas de 2025
+- **Decisión:** enviar por WhatsApp el aviso de ingreso de Lashnol, Plenitude y Charito Ferrari a 40 clientas de una sola compra de julio a septiembre de 2025 (38 enviados, 2 sin WhatsApp; registrado en el CRM el 25/12 a las 12:38).
+- **Quién la tomó:** Marina (lo confirmó el 26/12; no había pasado por `aprobaciones.md`).
+- **Cómo sabremos si funcionó:** compras de esas 38 hasta el 8/1. Seguimiento en el CRM el 28/12.
+
 ## 2026-12-25 · Adhesivos Neicha Elite cargados en la tienda
 - **Decisión:** cargar en Tiendanube el stock contado por Marina: Elite (+) 2g 4, Elite (+) 5g 5 y Elite 3g 5 (en la publicación "Adhesivo Elite", a $29.300).
 - **Motivo:** la factura de Neicha del 27/10 trajo 15 unidades que nunca se cargaron; la tienda las mostraba agotadas.

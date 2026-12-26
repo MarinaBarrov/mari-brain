@@ -19,7 +19,8 @@
 - Las facturas de Maxymova están cargadas en USD en Bases, pero `proveedores.md` dice EUR: falta confirmar.
 - El chequeo de competencia ya lee precios en 78 de 100 filas (25/12), pero solo 6 de 20 tiendas quedan en "ok" y compara contra `products.sale_price`, que difiere más de 5% del precio de la tienda en 171 variantes. Se venden $1,15M en 90 días sin costo cargado (Kit Lashnol, WOMAN, parche de laminado, entre otros).
 - Tareas abiertas en Bases: 10 (Fran 5, Ara 4, Marina 1); 6 vencidas al 26/12. El 26/12 aparecieron cerradas las de cajas x10 de Paso 1 BELLA, Neicha Elite y kits Lashnol, y el gerente cargó dos nuevas para Ara (despacho 26–28/12 y Elite 3g).
-- **WhatsApp sin aprobación registrada (26/12):** el 25/12 a las 12:38 el CRM registró 38 mensajes enviados (y 2 números sin WhatsApp) a 40 clientas de una sola compra de jul–sep 2025, con el aviso de Lashnol, Plenitude y Charito Ferrari. No está en `aprobaciones.md` ni en `decisiones.md`. Hipótesis: la tarea programada de reactivación. Falta que Marina confirme si lo aprobó.
+- **WhatsApp del 25/12:** aviso de Lashnol, Plenitude y Charito Ferrari a 40 clientas de 2025 (38 enviados), autorizado por Marina (confirmado el 26/12). Se mide el 8/1.
+- **Mensajes A a D:** Marina aprobó el 26/12 que salgan ese día (69 clientas); los envía Ara. E (15) sigue pendiente para el 4–9/1.
 - **Neicha Elite 3g (26/12):** la variante figura en 0; las 5 contadas el 25/12 probablemente quedaron en Master 3g (tarea de Ara). En Bases, Master 5g está vinculado a Elite 5g (vínculo a corregir, Fran).
 - `aprobaciones.md` tiene 8 ítems del 20/12, 5 del 22/12, 1 del 23/12, 2 del 25/12 (corte de los sábados y adelanto del Kit Charito, que el 26/12 stock recomienda retirar: se agota el 5–9/1) y 1 del 26/12 (recordatorio del corte de fin de año a la comunidad, martes 29/12) (el aviso de fiestas versión 3 se aprobó el 23/12 y pasó a `decisiones.md`). El 20/12 Marina confirmó las fechas de fiestas (despacho todos los días salvo domingos, 25/12 y 1/1), postergó los pedidos locales a enero, publicó el aviso de fiestas (versión 2) y dejó a propósito los precios cargados de Plenitude, Lashnol, Probenefit y Lashlock (11–21% de margen, salvo Probenefit).
 
@@ -41,6 +42,5 @@
 - ¿En qué fechas libera Pago Nube los $380.352?
 - ¿Cuánto tiene Mercado Pago "a liberar" y en qué fechas? ¿Descuenta de ahí la deuda de Dinero Plus? (decide si se llega al 13/01)
 - ¿Ara se toma vacaciones en enero? ¿En qué fechas y quién la cubre?
-- ¿Aprobaste el WhatsApp del 25/12 a las 40 clientas de 2025? Si no, revisar la tarea de reactivación.
 - Kit Lashnol: ¿6 para vender (como muestra la tienda) o agotado? Los sueltos quedan en 1 Paso 1 y 3 Paso 2.
 - Margen del 25%: ¿se mide con o sin el 3,5% de packaging como regla general? (cambia, por ejemplo, el Kit Charito de $37.200 a $39.500)

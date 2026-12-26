@@ -96,6 +96,7 @@ Margen con comisiones de Bases (15,56%) sin packaging. Si se aplica el mismo cri
 - **Cómo se revierte:** volver al precio anterior en Tiendanube.
 
 ### 2026-12-20 · retargeting-crm · Mensajes de WhatsApp a 51 clientas (5 segmentos)
+- **26/12: Marina aprobó A a D para que salgan hoy (ver `decisiones.md`). Queda pendiente solo E (15, del 4 al 9/1).**
 - **Qué:** 2 VIP dormidas, 25 frecuentes dormidas del último año, 17 avisos de Plenitude/Lashnol pendientes, 6 nuevas de oct/nov sin mensaje y 1 recurrente sin mensaje. Sin cupones. Los envía Ara con la fecha de corte que apruebes.
 - **Por qué:** el aviso de Plenitude/Lashnol trajo 16 compras por $1,07M desde el 27/11 (14 de 272 dormidas contactadas compraron, contra 2 de 587 no contactadas; no es prueba controlada). Las 31 frecuentes dormidas compraban en conjunto unos $0,82M por mes (techo, no venta asegurada).
 - **Ojo:** el segmento 3 empuja marcas que hoy dejan 10–16% de margen. Recomiendo mandarlo solo si aprobás la suba de precios de arriba.
