@@ -30,6 +30,7 @@ Tienda online de insumos profesionales para pestañas y cejas (lashup.com.ar, en
   - Fran: lo físico o lo que necesita sus accesos (etiquetas, ajustes en sistemas que los agentes no pueden tocar).
   - Marina: aprobar o rechazar en `aprobaciones.md` (con `/aprobaciones`) y decidir lo estratégico.
 - Las tareas para personas van a la tabla `tasks` de Bases, con el responsable en el título ("[Ara] …"). Como máximo 12 abiertas en total y 5 por persona. Si se llega al tope, no se cargan nuevas: se señala cuál está trabada.
+- Los WhatsApp que manda la tarea programada de reactivación (los que aparecen en el CRM como enviados sin usuario cargado) están autorizados por Marina (26/12/2026). No van como alerta ni a `aprobaciones.md`: se informan y se miden.
 - En diciembre no hay cupones ni descuentos. En enero y febrero sí se pueden proponer.
 - **De enero a marzo de 2027:** no se compra nada que no se haya vendido. Las reposiciones son solo de lo que rota, con cobertura de un mes como máximo, y se pagan con lo que entra, sin crédito (decisión de Marina del 20/12/2026). Prioridad de caja: el crédito de Mercado Pago de $1.983.719 vence el 13/01/2027.
 

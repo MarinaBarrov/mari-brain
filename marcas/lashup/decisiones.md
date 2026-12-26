@@ -2,6 +2,11 @@
 
 La más nueva va arriba. Solo se anota lo que Marina confirmó.
 
+## 2026-12-26 · Los envíos de la tarea de reactivación quedan autorizados
+- **Decisión:** los WhatsApp que manda la tarea programada de reactivación y que quedan registrados en el CRM se toman como autorizados por Marina. El gerente no los marca como alerta: los informa y mide sus resultados.
+- **Quién la tomó:** Marina, el 26/12.
+- **Cómo se revierte:** sacar la línea de `CLAUDE.md` de Lashup.
+
 ## 2026-12-26 · Mensajes de WhatsApp A a D salen hoy
 - **Decisión:** salen hoy, sábado 26/12, los borradores A (33 frecuentes dormidas), B (8 que hicieron un curso), C (9 con el aviso pendiente; versión del 26/12: Oily Glue Balm, Full Btox y bálsamos Lashnol, sin Paso 1 ni Paso 2 Lashnol sueltos ni Kit Charito) y D (19 nuevas de diciembre; a las de afuera de Córdoba que compraron del 19 al 24/12, cuando les llegue el pedido). Sin cupones ni fechas de llegada. E sigue pendiente para el 4–9/1.
 - **Quién la tomó:** Marina, el 26/12. **Ejecución:** los envía Ara (tarea en Bases). Textos en `reportes/crm/2026-12-26.md` (A, B y D iguales a los del 25/12).
